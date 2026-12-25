@@ -1,0 +1,296 @@
+{
+  "env": {
+    "tensorflow": "2.21.0",
+    "keras": "3.16.0",
+    "numpy": "2.1.3"
+  },
+  "models": {
+    "Custom CNN": {
+      "filename": "custom_cnn_retrained_best.keras",
+      "size_bytes": 5587656,
+      "input_shape": "(None, 224, 224, 3)",
+      "output_shape": "(None, 8)",
+      "total_params": 458184,
+      "trainable_params": 457224,
+      "non_trainable_params": 960,
+      "top_level_layers": [
+        "input_layer",
+        "data_augmentation",
+        "rescaling",
+        "conv2d",
+        "batch_normalization",
+        "max_pooling2d",
+        "conv2d_1",
+        "batch_normalization_1",
+        "max_pooling2d_1",
+        "conv2d_2",
+        "batch_normalization_2",
+        "max_pooling2d_2",
+        "conv2d_3",
+        "batch_normalization_3",
+        "max_pooling2d_3",
+        "global_average_pooling2d",
+        "dense",
+        "dropout",
+        "dense_1"
+      ]
+    },
+    "MobileNetV2": {
+      "filename": "mobilenetv2_retrained_final.keras",
+      "size_bytes": 25689916,
+      "input_shape": "(None, 224, 224, 3)",
+      "output_shape": "(None, 8)",
+      "total_params": 2587976,
+      "trainable_params": 1840712,
+      "non_trainable_params": 747264,
+      "top_level_layers": [
+        "input_layer_1",
+        "sequential",
+        "mobilenetv2_1.00_224",
+        "global_average_pooling2d",
+        "dense",
+        "dropout",
+        "dense_1"
+      ]
+    },
+    "EfficientNetB0": {
+      "filename": "efficientnetb0_retrained_final.keras",
+      "size_bytes": 29035613,
+      "input_shape": "(None, 224, 224, 3)",
+      "output_shape": "(None, 8)",
+      "total_params": 4059819,
+      "trainable_params": 1493608,
+      "non_trainable_params": 2566211,
+      "top_level_layers": [
+        "input_layer_4",
+        "efficientnetb0",
+        "global_average_pooling2d_1",
+        "dropout_1",
+        "dense_2"
+      ]
+    }
+  },
+  "shap_arrays": {
+    "background": {
+      "shape": [
+        10,
+        224,
+        224,
+        3
+      ],
+      "dtype": "float32",
+      "min": 0.0,
+      "max": 254.8264923095703
+    },
+    "explain": {
+      "shape": [
+        2,
+        224,
+        224,
+        3
+      ],
+      "dtype": "float32",
+      "min": 18.892799377441406,
+      "max": 245.64541625976562
+    }
+  },
+  "sample_inference_8": [
+    {
+      "true_class": "Anthracnose",
+      "file": "20211008_124334 (Custom).jpg",
+      "predictions": {
+        "Custom CNN": {
+          "predicted": "Anthracnose",
+          "confidence_pct": 99.4023,
+          "correct": true,
+          "prob_sum": 1.0
+        },
+        "MobileNetV2": {
+          "predicted": "Anthracnose",
+          "confidence_pct": 100.0,
+          "correct": true,
+          "prob_sum": 1.0
+        },
+        "EfficientNetB0": {
+          "predicted": "Anthracnose",
+          "confidence_pct": 99.9997,
+          "correct": true,
+          "prob_sum": 1.0
+        }
+      }
+    },
+    {
+      "true_class": "Bacterial Canker",
+      "file": "IMG_20211106_120833 (Custom).jpg",
+      "predictions": {
+        "Custom CNN": {
+          "predicted": "Bacterial Canker",
+          "confidence_pct": 99.9737,
+          "correct": true,
+          "prob_sum": 1.0
+        },
+        "MobileNetV2": {
+          "predicted": "Bacterial Canker",
+          "confidence_pct": 100.0,
+          "correct": true,
+          "prob_sum": 1.0
+        },
+        "EfficientNetB0": {
+          "predicted": "Bacterial Canker",
+          "confidence_pct": 99.9916,
+          "correct": true,
+          "prob_sum": 1.0
+        }
+      }
+    },
+    {
+      "true_class": "Cutting Weevil",
+      "file": "20211011_131101 (Custom) (Custom).jpg",
+      "predictions": {
+        "Custom CNN": {
+          "predicted": "Cutting Weevil",
+          "confidence_pct": 99.9992,
+          "correct": true,
+          "prob_sum": 1.0
+        },
+        "MobileNetV2": {
+          "predicted": "Cutting Weevil",
+          "confidence_pct": 100.0,
+          "correct": true,
+          "prob_sum": 1.0
+        },
+        "EfficientNetB0": {
+          "predicted": "Cutting Weevil",
+          "confidence_pct": 99.7301,
+          "correct": true,
+          "prob_sum": 1.0
+        }
+      }
+    },
+    {
+      "true_class": "Die Back",
+      "file": "20211129_160510 (Custom).jpg",
+      "predictions": {
+        "Custom CNN": {
+          "predicted": "Die Back",
+          "confidence_pct": 99.8795,
+          "correct": true,
+          "prob_sum": 1.0
+        },
+        "MobileNetV2": {
+          "predicted": "Die Back",
+          "confidence_pct": 100.0,
+          "correct": true,
+          "prob_sum": 1.0
+        },
+        "EfficientNetB0": {
+          "predicted": "Die Back",
+          "confidence_pct": 99.9976,
+          "correct": true,
+          "prob_sum": 1.0
+        }
+      }
+    },
+    {
+      "true_class": "Gall Midge",
+      "file": "IMG_20211106_161058 (Custom).jpg",
+      "predictions": {
+        "Custom CNN": {
+          "predicted": "Gall Midge",
+          "confidence_pct": 99.8581,
+          "correct": true,
+          "prob_sum": 1.0
+        },
+        "MobileNetV2": {
+          "predicted": "Gall Midge",
+          "confidence_pct": 100.0,
+          "correct": true,
+          "prob_sum": 1.0
+        },
+        "EfficientNetB0": {
+          "predicted": "Gall Midge",
+          "confidence_pct": 99.9904,
+          "correct": true,
+          "prob_sum": 1.0
+        }
+      }
+    },
+    {
+      "true_class": "Healthy",
+      "file": "20211231_123156 (Custom).jpg",
+      "predictions": {
+        "Custom CNN": {
+          "predicted": "Healthy",
+          "confidence_pct": 99.9227,
+          "correct": true,
+          "prob_sum": 1.0
+        },
+        "MobileNetV2": {
+          "predicted": "Healthy",
+          "confidence_pct": 100.0,
+          "correct": true,
+          "prob_sum": 1.0
+        },
+        "EfficientNetB0": {
+          "predicted": "Healthy",
+          "confidence_pct": 99.9676,
+          "correct": true,
+          "prob_sum": 1.0
+        }
+      }
+    },
+    {
+      "true_class": "Powdery Mildew",
+      "file": "20211109_121158 (Custom).jpg",
+      "predictions": {
+        "Custom CNN": {
+          "predicted": "Powdery Mildew",
+          "confidence_pct": 99.8919,
+          "correct": true,
+          "prob_sum": 1.0
+        },
+        "MobileNetV2": {
+          "predicted": "Powdery Mildew",
+          "confidence_pct": 99.9879,
+          "correct": true,
+          "prob_sum": 1.0
+        },
+        "EfficientNetB0": {
+          "predicted": "Powdery Mildew",
+          "confidence_pct": 99.9819,
+          "correct": true,
+          "prob_sum": 1.0
+        }
+      }
+    },
+    {
+      "true_class": "Sooty Mould",
+      "file": "IMG_20211108_120846 (Custom).jpg",
+      "predictions": {
+        "Custom CNN": {
+          "predicted": "Sooty Mould",
+          "confidence_pct": 99.9576,
+          "correct": true,
+          "prob_sum": 1.0
+        },
+        "MobileNetV2": {
+          "predicted": "Sooty Mould",
+          "confidence_pct": 100.0,
+          "correct": true,
+          "prob_sum": 1.0
+        },
+        "EfficientNetB0": {
+          "predicted": "Sooty Mould",
+          "confidence_pct": 99.9591,
+          "correct": true,
+          "prob_sum": 1.0
+        }
+      }
+    }
+  ],
+  "sample_correct_counts": {
+    "Custom CNN": 8,
+    "MobileNetV2": 8,
+    "EfficientNetB0": 8
+  }
+}

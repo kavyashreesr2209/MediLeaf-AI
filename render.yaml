@@ -1,0 +1,56 @@
+# Render Blueprint for MediLeaf AI (FastAPI Backend + Streamlit Frontend)
+# Deploy via: Render Dashboard -> New -> Blueprint -> Connect GitHub Repo
+#
+# IMPORTANT:
+# - Backend uses "standard" (2 GB RAM) because TensorFlow + 3 Keras models + Grad-CAM/SHAP
+#   exceed Render's 512 MB Free/Starter RAM limit.
+# - Frontend uses "free" (512 MB RAM) because app.py only makes HTTP requests (no ML imports).
+
+services:
+  - type: web
+    name: medileaf-ai-api
+    runtime: docker
+    plan: standard
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: TF_CPP_MIN_LOG_LEVEL
+        value: "2"
+      - key: TF_ENABLE_ONEDNN_OPTS
+        value: "0"
+      - key: MAX_IMAGE_SIZE_MB
+        value: "10"
+      - key: DEFAULT_SHAP_BACKGROUND_SAMPLES
+        value: "2"
+      - key: MAX_SHAP_BACKGROUND_SAMPLES
+        value: "5"
+      - key: DEFAULT_SHAP_NSAMPLES
+        value: "5"
+      - key: MAX_SHAP_NSAMPLES
+        value: "15"
+      - key: LOG_LEVEL
+        value: "INFO"
+      # Replace with your deployed Streamlit URL (comma-separated if multiple)
+      - key: CORS_ORIGINS
+        value: "https://medileaf-ai-ui.onrender.com,http://localhost:8501"
+
+  - type: web
+    name: medileaf-ai-ui
+    runtime: python
+    plan: free
+    buildCommand: pip install --upgrade pip && pip install -r requirements-frontend.txt
+    startCommand: streamlit run app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true --server.enableCORS false --server.enableXsrfProtection false
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.2"
+      # Update to the exact public HTTPS URL assigned to medileaf-ai-api after first deploy
+      - key: MEDILEAF_API_URL
+        value: "https://medileaf-ai-api.onrender.com"
+      - key: MEDILEAF_REQUEST_TIMEOUT
+        value: "60"
+      - key: MEDILEAF_XAI_TIMEOUT
+        value: "180"
+      - key: MAX_IMAGE_SIZE_MB
+        value: "10"

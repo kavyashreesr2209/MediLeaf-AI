@@ -1,0 +1,177 @@
+{
+  "files": {
+    "models/custom_cnn_retrained_best.keras": {
+      "drive_id": "1iaxkpn_P6YgcvPeXxxaCsCho5ISz8_xR",
+      "size_bytes": 5587656,
+      "sha256": "84dbf422b2b921c3fcbe38ba37f2ea40d109afd15e4e3759daec0c198fe76641",
+      "drive_path": "models_retrained/custom_cnn_retrained_best.keras"
+    },
+    "models/mobilenetv2_retrained_final.keras": {
+      "drive_id": "11pHQ9uhhDuqY9DFGnL8WXpiMqU-jK1Se",
+      "size_bytes": 25689916,
+      "sha256": "8f084343ba3e25e2dad1ecafa97ce3c6794050cd5d2715c1b9d7f4f4be13182f",
+      "drive_path": "models_retrained/mobilenetv2_retrained_final.keras"
+    },
+    "models/efficientnetb0_retrained_final.keras": {
+      "drive_id": "1gw5ybje2mduuJBWv6wa8w3qSqmVPYL5Z",
+      "size_bytes": 29035613,
+      "sha256": "157701984f22097354e9c036f7c831d30eb1897efeb83ab953a46f115f385c30",
+      "drive_path": "models_retrained/efficientnetb0_retrained_final.keras"
+    },
+    "shap/shap_background_images.npy": {
+      "drive_id": "1zBhmbKrx-RpONNKF-smgCePTB3HTeJQe",
+      "size_bytes": 6021248,
+      "sha256": "72fc1ec6ecd38cc36de764f2209dff8757c952d9241dab0876f3f6efe719715d",
+      "drive_path": "shap/shap_background_images.npy"
+    },
+    "shap/shap_explain_images.npy": {
+      "drive_id": "1w2M8FSzmNP6QCysvSFYxBmRMuJWdyC1h",
+      "size_bytes": 1204352,
+      "sha256": "39bd29d3567d0525821a3f6d56815aaab368c4fa2da8c62fb701f42b9a0dfb8f",
+      "drive_path": "shap/shap_explain_images.npy"
+    },
+    "shap/Custom_CNN_SHAP.png": {
+      "drive_id": "1WZKjy1_qSBT0qYdC1kamLgpW4u11S4WG",
+      "size_bytes": 144559,
+      "sha256": "c6c09aba83d8276324033dd13fdf1f238bafddaa1e77f9d3517fce7d6d7d626b",
+      "drive_path": "shap/Custom_CNN_SHAP.png"
+    },
+    "shap/MobileNetV2_SHAP.png": {
+      "drive_id": "1B8MkYxmhPwKCLQ8vOuBkROtx6B3dM6b8",
+      "size_bytes": 128271,
+      "sha256": "a719c410d225bf9cbaabb2030a72c40d6a56eb261183491a833c78dce7a8b2b7",
+      "drive_path": "shap/MobileNetV2_SHAP.png"
+    },
+    "shap/EfficientNetB0_SHAP.png": {
+      "drive_id": "1qO3qfLmhwawLK1mWgUGDBST_DwGNZU54",
+      "size_bytes": 119954,
+      "sha256": "60b40055cc0f5039ad1f7c5e72906bae699854f13e795876a28908e0e61608bc",
+      "drive_path": "shap/EfficientNetB0_SHAP.png"
+    },
+    "shap/three_model_shap_comparison_retrained.png": {
+      "drive_id": "1yP4375fqanL5LuoDwNoiEN5VEWB6hFp0",
+      "size_bytes": 573668,
+      "sha256": "c74121bc5c6acf574727534f95000b8b1c87e070c70210601d406a37c6552a09",
+      "drive_path": "shap/three_model_shap_comparison_retrained.png"
+    },
+    "gradcam/three_model_gradcam_comparison_retrained.png": {
+      "drive_id": "1RqQsz7KhW31krgPNZ7KS4_qFzYO-m9LR",
+      "size_bytes": 410267,
+      "sha256": "1f6ea15b61a74c0f41002d622e13d02a892eaaae940b416e46357c51f18b91ef",
+      "drive_path": "gradcam/three_model_gradcam_comparison_retrained.png"
+    },
+    "plots/accuracy_comparison.png": {
+      "drive_id": "1sqiEcExL33O9vniXfYmwLKKtXA6pegh4",
+      "size_bytes": 113521,
+      "sha256": "70d9a80b8dbf73bfbaf7cb3bda2b2b01f9bc752e7c59a531b4ce5d7ce228681a",
+      "drive_path": "final_test_evaluation/accuracy_comparison.png"
+    },
+    "plots/macro_precision_comparison.png": {
+      "drive_id": "1m8djm5sK491zXC55pS5QjIOi64zUI2NT",
+      "size_bytes": 117360,
+      "sha256": "5352189014579b95e153b12d10a511bf1c543f51e999d108a276f658466aea90",
+      "drive_path": "final_test_evaluation/macro_precision_comparison.png"
+    },
+    "plots/macro_recall_comparison.png": {
+      "drive_id": "1fh8pJh8EiXTASdxrTSdgnpzQPmz4Wm1t",
+      "size_bytes": 115896,
+      "sha256": "366ae723d7448ca399515d4a635a3a81478564e2d24f434059ab2e5839d47e21",
+      "drive_path": "final_test_evaluation/macro_recall_comparison.png"
+    },
+    "plots/macro_f1_comparison.png": {
+      "drive_id": "1yaLTz8nHqvaLr1OMFYBEq7lP7ve2WhUj",
+      "size_bytes": 110085,
+      "sha256": "439550113dcd37e7f4a9f59ed2a65911e2bf8be569115131030e4b589514f2c6",
+      "drive_path": "final_test_evaluation/macro_f1_comparison.png"
+    },
+    "plots/weighted_f1_comparison.png": {
+      "drive_id": "1NqVIzsY2Kk7oOxMHsbErmWiYHh0z7PZV",
+      "size_bytes": 114124,
+      "sha256": "7e20acb609db97b28e224f3ef2c19e78c18cf5922657df7bc2df6bfe4d3b00fb",
+      "drive_path": "final_test_evaluation/weighted_f1_comparison.png"
+    },
+    "app.py": {
+      "drive_id": "1rctf4MtgLRnpWcevLOojzG1-yP0Bu6wK",
+      "size_bytes": 25539,
+      "sha256": "23e201ac3dc9bbd030b89874c95cf2aa62a8e459dba0c2b082c85cbb087485a0",
+      "drive_path": "app.py"
+    },
+    "results/custom_cnn_classification_report.csv": {
+      "size_bytes": 623,
+      "sha256": "15375a0a108731992b238d29f8cff96b8b95089a5c8c452f5dc617b901258dbf",
+      "drive_path": "final_test_evaluation/custom_cnn_classification_report.csv"
+    },
+    "results/custom_cnn_confusion_matrix.csv": {
+      "size_bytes": 335,
+      "sha256": "e9e37e179153b8ee4efa8c978f43d64b912478dcb107dcbf614a00e6c814ba8c",
+      "drive_path": "final_test_evaluation/custom_cnn_confusion_matrix.csv"
+    },
+    "results/efficientnetb0_classification_report.csv": {
+      "size_bytes": 594,
+      "sha256": "e142dcc71e022db5465e5ef2db67fbd3ca983f5a9db7463029307a10bea48322",
+      "drive_path": "final_test_evaluation/efficientnetb0_classification_report.csv"
+    },
+    "results/efficientnetb0_confusion_matrix.csv": {
+      "size_bytes": 335,
+      "sha256": "48bc566b1ac253af81fc5a9011b44b94b3fb5293dcc4369b5b60475c5f5de88d",
+      "drive_path": "final_test_evaluation/efficientnetb0_confusion_matrix.csv"
+    },
+    "results/mobilenetv2_classification_report.csv": {
+      "size_bytes": 623,
+      "sha256": "32657b2b4800f5c3ff40a5cbd8752f6ee477df3be7b5c287791518f25d5bb9ad",
+      "drive_path": "final_test_evaluation/mobilenetv2_classification_report.csv"
+    },
+    "results/mobilenetv2_confusion_matrix.csv": {
+      "size_bytes": 335,
+      "sha256": "888233bdab0274ed605d2af10a8937f7eacace66e3e850c84e29162c07d64929",
+      "drive_path": "final_test_evaluation/mobilenetv2_confusion_matrix.csv"
+    },
+    "results/three_model_test_metrics.csv": {
+      "size_bytes": 388,
+      "sha256": "5b9231e76fe5c01a2599d17ce17d1168ab892c306f9415141928d46f697b765e",
+      "drive_path": "final_test_evaluation/three_model_test_metrics.csv"
+    },
+    "results/training_logs/custom_cnn_training.csv": {
+      "size_bytes": 3155,
+      "sha256": "658b74bf88fe46a2fca6fb53a49c435f92d7f1c1381c2aea8bf93937ad788d15",
+      "drive_path": "results_retrained/custom_cnn_training.csv"
+    },
+    "results/training_logs/mobilenetv2_finetune_training.csv": {
+      "size_bytes": 1108,
+      "sha256": "cd311dc173d9c1362551d5cf25cbe9b28389d0499f4399b085640f0011001e07",
+      "drive_path": "results_retrained/mobilenetv2_finetune_training.csv"
+    },
+    "results/training_logs/mobilenetv2_training.csv": {
+      "size_bytes": 1616,
+      "sha256": "9a009d5f3ad503c7bac868af20a3fb6bdc8015127ec48a751fa2c0e45a019e86",
+      "drive_path": "results_retrained/mobilenetv2_training.csv"
+    },
+    "results/splits_leakage_free/test.csv": {
+      "size_bytes": 91230,
+      "sha256": "a641cbd125918c7f9caa9213218f64119ddb1b6ffb852d37177ab6cb34cd439b",
+      "drive_path": "splits_leakage_free/test.csv"
+    },
+    "results/splits_leakage_free/train.csv": {
+      "size_bytes": 425452,
+      "sha256": "eed5c92d4e0d9e2d504bf6aac24b20b842c27018fdb1969377b9a56f767a5cf8",
+      "drive_path": "splits_leakage_free/train.csv"
+    },
+    "results/splits_leakage_free/val.csv": {
+      "size_bytes": 91193,
+      "sha256": "be540726dba27b2d563584976ec76102e9c80ac72fd9726ec3a53624f04512da",
+      "drive_path": "splits_leakage_free/val.csv"
+    }
+  },
+  "duplicate_checks": {
+    "models_retrained/mobilenetv2_finetune_best.keras": {
+      "sha256": "8f084343ba3e25e2dad1ecafa97ce3c6794050cd5d2715c1b9d7f4f4be13182f",
+      "matches": "models/mobilenetv2_retrained_final.keras",
+      "identical": true
+    },
+    "models_retrained/efficientnetb0_finetune_best.keras": {
+      "sha256": "157701984f22097354e9c036f7c831d30eb1897efeb83ab953a46f115f385c30",
+      "matches": "models/efficientnetb0_retrained_final.keras",
+      "identical": true
+    }
+  }
+}

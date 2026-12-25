@@ -1,0 +1,598 @@
+image_path,label,image_hash
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140540 (Custom).jpg,Bacterial Canker,81086b9346674b8d8cdf19652dc36cb5
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162455 (Custom).jpg,Cutting Weevil,2e49d6252ccb5ab4e44be399684aa6dd
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162112 (Custom).jpg,Gall Midge,93c89ca36c3973c5e41f703565c8146a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_161401 (Custom).jpg,Healthy,a990bcb0e66f0f3cf7574b80d53578c4
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_163716 (Custom).jpg,Die Back,0ecc1177acc2a781d88a5d963e55c9da
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_140309 (Custom).jpg,Anthracnose,4a923213018c33a62a197c8537a0998c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_155815 (Custom).jpg,Healthy,62fbb7c5c6866de990b3ba777dc28b8e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_161903 (Custom).jpg,Healthy,380b3c51fe936088f7f32d7318b03851
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_125312 (Custom).jpg,Healthy,a5ef7774b87bd322341fae41f11966d9
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135232 (Custom).jpg,Bacterial Canker,89da3a8906b9626c08cae94ab6bea9dd
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163945 (Custom).jpg,Gall Midge,51e1ea36cf14a939cdd4fe6824bbe3e5
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125331 (Custom).jpg,Powdery Mildew,e0291c59c25e7e57d190e8dd65882b57
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_121541 (Custom).jpg,Sooty Mould,0f3a2ecdab44c8921b903d674e4ef0c7
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122357 (Custom).jpg,Sooty Mould,eb8c572e0531738562de70a4b88b4d5c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_162145 (Custom).jpg,Die Back,b66df14abbdcedd06fa040a7e9238eec
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_155345 (Custom).jpg,Healthy,81a3fa8bf8afa5141f7c439cdd5371d6
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/IMG_20211028_002841 (Custom).jpg,Die Back,496aaadcbc5bf48d47b18bc0b1dfd302
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140846 (Custom).jpg,Bacterial Canker,fded92ac3b4a4fbb15b9c7fc095163c3
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_121956 (Custom).jpg,Powdery Mildew,482c256ca9194c3edaf66f93c65a2c4a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125744 (Custom).jpg,Powdery Mildew,6c1b24fd1ac4dc7cdaa8c6d81b475e6f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_124816 (Custom).jpg,Healthy,f7c104c55f436c7b0666dce8082228f2
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_125322 (Custom).jpg,Healthy,8aba9efa1d7e3683879eaf5199b9e129
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122339 (Custom).jpg,Sooty Mould,21c519cd149c8335da5537c502891414
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_143710 (Custom).jpg,Powdery Mildew,b5935b3a2d1700ff64e9569e00ece93f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_121422 (Custom).jpg,Powdery Mildew,8627a2a6332c370d7cb98686dbb228df
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/IMG_20211028_003845 (Custom).jpg,Die Back,35c69414a0dc0ba8cabca4c229e2095c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124434 (Custom).jpg,Powdery Mildew,2025a61086847046c6e2f613780308d7
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161610(0) (Custom).jpg,Cutting Weevil,454e5e89b8faa31c1e5f6e2fb39f7eb6
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123730 (Custom).jpg,Sooty Mould,923ae8474e3167065ad5712b64686e03
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_162822 (Custom).jpg,Anthracnose,e0c85266ea42f05b48030568b0b67fcc
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162040 (Custom).jpg,Gall Midge,2feaf52479fe57587459c9a9b743ea90
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_123124 (Custom).jpg,Powdery Mildew,a075b465cbf376c0748dd7aeb6607ce6
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_160525 (Custom).jpg,Anthracnose,740b8959f427947debfac041e457320e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163614 (Custom).jpg,Gall Midge,f080c6c00f9ced1c44cd54be47e11688
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124011 (Custom).jpg,Powdery Mildew,7fa9ffab5eb9aca6f5e527c340743543
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_160338 (Custom).jpg,Healthy,c3d690b5fa37c25bb0502a72be3f91e1
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163942 (Custom).jpg,Gall Midge,e3670226d9361990ea9fe8603a217b95
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_161439 (Custom).jpg,Healthy,8d415efd2b0be921eccde7260ba4431c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_143050 (Custom).jpg,Bacterial Canker,4f866c861b3b73bf5135c0aee4e19f86
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164058 (Custom).jpg,Gall Midge,71619ca370e4c63bc69cd41d4e8effe6
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211008_124624 (Custom).jpg,Anthracnose,4b795bbf22ac2fae10aa32795f53e415
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_122347 (Custom).jpg,Powdery Mildew,3b07af77135d4308e4d43f043180024b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_155027 (Custom).jpg,Sooty Mould,fe901d062030bdcc12d6e6ed2addaffd
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_164355 (Custom).jpg,Die Back,2d4cbb0cec71a1e793a915f60c2fbb21
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_121223 (Custom).jpg,Powdery Mildew,d7c29799d4b43c0b22f9fbe626f53b91
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164502 (Custom).jpg,Gall Midge,fc747a5c027f2e34d36cf928b0641bd1
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_121327 (Custom).jpg,Bacterial Canker,205eb15736140a8931850e015379bab1
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_170308 (Custom).jpg,Gall Midge,0f92d0faf6f23a416a788df32db54952
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_130143 (Custom).jpg,Powdery Mildew,d14f81c6b00127126ee6f368182658aa
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122444 (Custom).jpg,Sooty Mould,af169ff50bc89a95bf50ab9939099281
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_162050 (Custom).jpg,Healthy,d4891852b52444944046b9daa17775a4
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140023 (Custom).jpg,Bacterial Canker,a38d88e890ae1d25d9a47757f53dec03
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_121754 (Custom).jpg,Powdery Mildew,352d2a20c320efdd9dc10069f09f9c76
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122305 (Custom).jpg,Sooty Mould,73336ea451a41b50cff6e6b8259f444b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163058 (Custom).jpg,Gall Midge,fb3cec25e8d6afb810eea430ab804774
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163250 (Custom).jpg,Gall Midge,6a4a21ce4a21fa5935c5e6aae2f39d68
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_161445 - Copy (Custom).jpg,Gall Midge,de016ba5f59045dbfd80bdcabbd05e9d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_121717 (Custom).jpg,Powdery Mildew,bbc1f388405404d080add4d301fb0330
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211011_133815 (Custom).jpg,Anthracnose,25fd3706b0255c6cbd80ed2cea18f276
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163821 (Custom).jpg,Gall Midge,87cd1cbc418160e84b075f41cb252002
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161913(0) (Custom).jpg,Cutting Weevil,74aba2b9423dfaebf342a24b46f2e25c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_123139 (Custom).jpg,Powdery Mildew,0c0ac4701784f75a5377f36faa7d012d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161140 (Custom) (Custom).jpg,Cutting Weevil,430b03263cd9ccd1985f9316a64a0532
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_140220 (Custom).jpg,Cutting Weevil,a520dc313ed649e9d8d60de61e478fbc
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_170013 (Custom).jpg,Gall Midge,7e9e03fcbc120454c4e2a89219c7a65a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161614 (Custom) (Custom).jpg,Cutting Weevil,e3372242d6c088bc83e85470cc247e31
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162641 (Custom).jpg,Gall Midge,20c6e601d9a8a5eb50082331908bd9b9
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_121157 (Custom).jpg,Bacterial Canker,34f93fe6a712f9b9b66f36b236ad1ecc
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_143242 (Custom).jpg,Bacterial Canker,791dd076bbd73dc40cd05f269cdf366a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_161024 (Custom).jpg,Die Back,a724941e3f927bb8b28733ac1f0814a2
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_170037 (Custom).jpg,Gall Midge,b95d5955472e8f1b1c2314994d43305a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_130002 (Custom).jpg,Healthy,d96a90b033c0920ffe734db09a66a868
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_161512 (Custom).jpg,Die Back,d0a918e3aa5ee4999a795939f431bdc5
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162434(0) (Custom) (Custom).jpg,Cutting Weevil,86db356f2defc1573690051e0680c0b4
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_121550 (Custom).jpg,Sooty Mould,46fcc969a2527035adcd762ae5733cbc
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_130238 (Custom).jpg,Healthy,ae6fa27e141e8f45ceb52d9d6e45d8fb
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_122104 (Custom).jpg,Powdery Mildew,b756d39c270cc35e7259cfb3c2dafff7
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_160419 (Custom).jpg,Healthy,2990cfc25b3a9d4ad2effcec7f95ffc7
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161245 (Custom).jpg,Cutting Weevil,41c863cb4bed500c7a82b755a0775bcc
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_161249 (Custom).jpg,Gall Midge,421b12bd8d2c619ddfbcc564ee0d5e9e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122714 (Custom).jpg,Sooty Mould,608e187817ed7996788e3a39408543cd
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_162912 (Custom).jpg,Die Back,543b93151d4720f8aeadb84d3cb5121f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162122 (Custom).jpg,Gall Midge,1b142f8f7aa16e50c2556fd7b7f51dd0
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_142934 (Custom).jpg,Bacterial Canker,da56679baaffe9994027a878cb06b693
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_124922 (Custom).jpg,Healthy,b5d711a517c3d04d284f32900a80cfdf
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162528 (Custom) (Custom).jpg,Cutting Weevil,b35a0fa9f319dad1d3390c1aacb54d5a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162423 (Custom).jpg,Cutting Weevil,5768135653f2b864882ce35321fb5a4d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_134930 (Custom).jpg,Bacterial Canker,affc7045b20fed8e592d386355f2a3f5
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162500 (Custom).jpg,Cutting Weevil,56f2f2f3d9ab4f68f3b4e46f4f8ac8df
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_161533 (Custom).jpg,Healthy,dbe5bd820352fa135454d02a6d9ee06c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162854 (Custom).jpg,Gall Midge,c89e973aaf4ad9a9bdd9a1c2dd7654aa
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_164007 (Custom).jpg,Die Back,5d411e6435d82d425bae40544990dc1a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_160531 (Custom).jpg,Anthracnose,ec044e5daba83368851a05ebe8fafb0c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162519 (Custom) (Custom).jpg,Cutting Weevil,91f6d2d16216e34712bd837e0e88dde6
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123015 (Custom).jpg,Sooty Mould,eb5e3d6aa1bc29a3dbbe76c1bfac80fb
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_143356 (Custom).jpg,Bacterial Canker,f1441389113913f2a09bde81942a921b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_165818 (Custom).jpg,Gall Midge,84a0d62875ec1b5f12fd450e33cff34d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_121621 (Custom).jpg,Sooty Mould,ac3df8f4e071569facaff12a928098ce
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211212_150355 (Custom).jpg,Sooty Mould,69e5cf0048d3dec842b8f5cdcf29dd9a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124711 (Custom).jpg,Powdery Mildew,5f33d5594f88801a59da28bff6ec461a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164106 (Custom).jpg,Gall Midge,0132cfb672bde2715e03c867e6ea9303
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_160915 (Custom).jpg,Cutting Weevil,5f79aba2b6aaf6ee63c72f7ec728de75
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161924 (Custom).jpg,Cutting Weevil,0d02e774ab2834a0225bfad31452ac69
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123436 (Custom).jpg,Sooty Mould,9d0299a196c524fa6a6c224efd8aaf3e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_130215 (Custom).jpg,Powdery Mildew,acb2f03c1de80fead87cf0e62b0754e8
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_142617 (Custom).jpg,Bacterial Canker,45cdf78df675d0ecf228c4de8f1bef52
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_115547 (Custom).jpg,Powdery Mildew,3b57bb6e7d004c4fed2d254ed73f3715
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211212_143114 (Custom).jpg,Sooty Mould,52cced42422b6fc1b81a6fdb45fedb9d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135234 (Custom).jpg,Bacterial Canker,1257381d77836d0cb1811721b8a57958
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_153126 (Custom).jpg,Anthracnose,f8a51b4fcfb053c7933f0effefdee6a0
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162125 (Custom).jpg,Cutting Weevil,559ff516bd4c6b58cf21c44650b8d5db
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_140636 (Custom).jpg,Anthracnose,c7fcedb55dc66c52f2406564146743a7
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_121835 (Custom).jpg,Powdery Mildew,d54741724abd3c23adbb0013636f6b5a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_123939 (Custom).jpg,Powdery Mildew,043a950802c0d16598da19616b78e321
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_121320 (Custom).jpg,Powdery Mildew,7fd68bc32be68548acb84840b03cd2ab
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164702 (Custom).jpg,Anthracnose,40d9dd747c71be2a7c555c7e73f6a91c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_115646 (Custom).jpg,Powdery Mildew,95a7111030fc04a3c62d1bc9872cef77
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162416 (Custom).jpg,Gall Midge,b1597cbea5ecfb9135dcd3285fb3341e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_162815 (Custom).jpg,Die Back,a7aa243c2034b359872aa80f945ab5b9
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_161426 (Custom).jpg,Gall Midge,13a914944c3e0ef998dd7ddb03f39633
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_160344 (Custom).jpg,Healthy,20bbe84e06bbb7b980b9a615ac30623b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211008_124501 (Custom).jpg,Anthracnose,af327c3f17e67f683ed0f8be1c247ee9
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163723 (Custom).jpg,Gall Midge,a6c80ad971f69ac8b6702c012dad7467
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_162827 (Custom).jpg,Die Back,f52791d26809052b646a2bb9e5979371
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_122322 (Custom).jpg,Powdery Mildew,89c15bbcf215cb3fe2602ca1df8810dd
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_160718 (Custom).jpg,Healthy,3c8b61663649ba8e3ff5bbc3f2ce3718
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211008_124252 (Custom).jpg,Anthracnose,494bc7a9a91a961fbdfd8d1d29996d5f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123559 (Custom).jpg,Sooty Mould,93f4c9fa67db15188ec0cc8f25c71a2e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161919 (Custom).jpg,Cutting Weevil,11da3a5867eca718896408b61e8161b8
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_125037 (Custom).jpg,Healthy,72c61467a84478e04c40a9271b77611b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125842 (Custom).jpg,Powdery Mildew,f671ff247b2d1deb69e888b728f3cee5
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164127 (Custom).jpg,Anthracnose,6c2f2cfbee7ddf0ac6f9f739c5cf29b4
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/IMG_20211027_194645 (Custom).jpg,Die Back,356463a0811563131bb1ef067d87d711
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135128 (Custom).jpg,Bacterial Canker,a0ad5eea7abd2e12657080e36ce78db1
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_163657 (Custom).jpg,Die Back,3038a392c57fabd7356ff45404948d25
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_130129 (Custom).jpg,Powdery Mildew,46e07b4a94b2d84c8dd1150ce0318e7b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123128 (Custom).jpg,Sooty Mould,4178e63953adbcf75eb6655cb032dc4e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140604 (Custom).jpg,Bacterial Canker,ccd63afe862076d6310186b06c4df81e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124101 (Custom).jpg,Powdery Mildew,e79e72de77999654f3605af6c05adb50
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_160557 (Custom).jpg,Anthracnose,80947ee817d1b83e0690741e5a2a8682
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141137 (Custom).jpg,Bacterial Canker,03950f936fde2e622471c228ff747c63
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123516 (Custom).jpg,Sooty Mould,7067849095f0fb10b480487f11f3899b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_163027 (Custom).jpg,Die Back,e369e97dc9d5c89007354b1ccf27934b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122206 (Custom).jpg,Sooty Mould,180ed035861585677e31d91d6619659a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_155229 (Custom).jpg,Healthy,0ebf7be3c49ae4de5110944566ee60db
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_170534 (Custom).jpg,Cutting Weevil,2c587616e90a712e756f7dc6e2ce05bf
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162802 (Custom).jpg,Gall Midge,20e430f12e120aa7ca5fd6b60c3507e4
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_123133 (Custom).jpg,Powdery Mildew,ee5d351acdddf19fa44c42f7a3c5ec43
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_161154 (Custom).jpg,Gall Midge,09dc8dc2b8b8fd4e1c62ff78b8b4cb42
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211212_145117 (Custom).jpg,Sooty Mould,9ae90fbd33e3ac18a1c00867ed2797b1
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_160810 (Custom).jpg,Healthy,8d1650503b78eafff59bf6bda64173aa
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164323 (Custom).jpg,Gall Midge,5428686ffb7e97d31bbdd9834ad99c6d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_160617 (Custom).jpg,Die Back,6a26c3e30b81e6d3635ec4a85cbb87f5
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_121547(0) (Custom).jpg,Powdery Mildew,08570958a27e096b47043c4ababeab92
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125050 (Custom).jpg,Powdery Mildew,85414d467c3b1e2590abc769b69499b6
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_162243 (Custom).jpg,Healthy,b53b77c59ac74ff1526da57ac4d486af
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_134336 (Custom).jpg,Bacterial Canker,8f504c62f687b32e6241309591a420ea
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164101 (Custom).jpg,Gall Midge,f80b0f1dd93c833451340740c98445e4
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161453 (Custom).jpg,Cutting Weevil,92188dadc6ffbf4410acd8127a768982
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_143254 (Custom).jpg,Bacterial Canker,0093e1ed52505121861a7c49ab919f4c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_160802 (Custom).jpg,Healthy,4b437406b91863593a463f158824528a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125031 (Custom).jpg,Powdery Mildew,3b5f49b92d4ea723add9bdd83c3e15c9
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211011_165858 (Custom).jpg,Anthracnose,f8b5526846af31ebd0032f972b5686b4
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211212_144917 (Custom).jpg,Sooty Mould,a393e0a96eabcbc1ef4946363096a0f8
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162454(0) (Custom).jpg,Cutting Weevil,9c805255eeb707a3c2e3f0c2abe125e0
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141941 (Custom).jpg,Bacterial Canker,1a094dfe4eb5013780497fb5817ec398
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162428 (Custom) (Custom).jpg,Cutting Weevil,f8b54907dd91ec6763773556d8d63bf4
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/IMG_20211027_194809 (Custom).jpg,Die Back,2ba3e485411a1622eeebc9f4deb2e316
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161127 (Custom) (Custom).jpg,Cutting Weevil,eae863c43290ddd8eadf723e182b773b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_164017 (Custom).jpg,Die Back,832b5f95217ff09e370b66152e48a711
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162058 (Custom) (Custom).jpg,Cutting Weevil,a71114b522b569bafc3b3f3d64e36f7f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122428 (Custom).jpg,Sooty Mould,236ae469837d115bad0aee07758a84c1
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_121545 (Custom).jpg,Powdery Mildew,0f1bedc59d0a9cb88963c8da1d7bfcdf
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162647 (Custom).jpg,Gall Midge,c5955799ab9db0ca22fca195f7d67411
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211011_134647 (Custom).jpg,Anthracnose,42c8cc7c01801869e58cf29bbec28376
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_162117 (Custom).jpg,Die Back,9d499b10fa560c11a856f485850f426b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_121405 (Custom).jpg,Bacterial Canker,f5e0420c67b21c44245c0e709680ac5a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211008_125137 (Custom).jpg,Anthracnose,aaa873007eafc7531eccc2dba03fe7e6
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161616 (Custom) (Custom).jpg,Cutting Weevil,040e0f6858817fc842edfb48729db1ce
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_115652 (Custom).jpg,Powdery Mildew,03c4aa11e75cf450da712905778ac363
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140710 (Custom).jpg,Bacterial Canker,80e0e14d6dc10befd7b60713d44fffaf
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161346 (Custom).jpg,Cutting Weevil,54c6f426cd51c92b367c32bbaece0460
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211011_133438 (Custom).jpg,Anthracnose,c222f09354759aa17f1ff0105d374b13
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161520 (Custom).jpg,Cutting Weevil,1154687e4c5ad903d8fabc843251db54
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122708 (Custom).jpg,Sooty Mould,81655361411fbc0e31bc5e01c49d6236
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154410 (Custom).jpg,Sooty Mould,0b2e7e1e8dab54c74923c4a012c8162c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/IMG_20211028_003650 (Custom).jpg,Die Back,cc85f071642b8a7901de30800bd683c2
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211212_145339 (Custom).jpg,Sooty Mould,397d66ae87d37aeeacf53ba754b0df58
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_160857 (Custom).jpg,Healthy,04bc9a4701409522220691454a55c08c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_122231 (Custom).jpg,Powdery Mildew,ed89735c26658162e794465afdcbfbbc
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/IMG_20211027_183432 (Custom).jpg,Die Back,a1888db1dd4246719dc4b71010d9acc8
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123525 (Custom).jpg,Sooty Mould,a0e7eeb04af19de2912bf3cd1c59ef0c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_160913 (Custom).jpg,Die Back,d239e0fdf97fcdd210d2e322f827bead
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_121303 (Custom).jpg,Powdery Mildew,fcdbcd7f2fd5618a0e6c4a3045037031
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_161958 (Custom).jpg,Healthy,311f7539e43a700f7243d0f2e20dff8b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_120850 (Custom).jpg,Bacterial Canker,6468b83cd019fac1fc4b5f970716e71f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211008_125132 (Custom).jpg,Anthracnose,9ba39026551990ec6621e28bc585cfe0
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_161822 (Custom).jpg,Healthy,a1e80b26207f9c1fc74b161932650d38
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_155637 (Custom).jpg,Healthy,1dc6c04bb08f558fc21c5e06a65931ae
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_161935 (Custom).jpg,Healthy,90551045ba26f5824dff3e1c6cc54421
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_170214 (Custom).jpg,Gall Midge,41718fb41638b6d696a54f56148902be
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_161639 (Custom).jpg,Gall Midge,4e2440b3f1a0bb5eac984c290c60010b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_140220 (Custom) (Custom).jpg,Cutting Weevil,25a77cc2ac4d26eec473abf03cfb896e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_123737 (Custom).jpg,Healthy,aab923dc5f4da0ebb838b5665473c52d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_162418 (Custom).jpg,Die Back,2b89246d8051b0e565582dfa0284fb63
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141642 (Custom).jpg,Bacterial Canker,df5032898429a42cec0768f63cdde4ce
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_123936 (Custom).jpg,Powdery Mildew,929a6705646deb501b9fdfee22a27212
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_140320 (Custom).jpg,Anthracnose,0407d1cc86389b99ff46c080605e860a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_161329 (Custom).jpg,Anthracnose,75998f0d227e278c8fce1233161a614b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_161321 (Custom).jpg,Anthracnose,b05665d3caf91cf517bbcf08be951f30
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162501(0) (Custom) (Custom).jpg,Cutting Weevil,a9356019c04f73636c064e643a34d3c3
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141745 (Custom).jpg,Bacterial Canker,058360c61598d3cae1ed8e9442231989
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_160300 (Custom).jpg,Healthy,f1d7bad2f3ea627d7fed57cdc8bed658
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_123552 (Custom).jpg,Healthy,c470040f5be77eea80dc77bf3c0d0ce1
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161619 (Custom).jpg,Cutting Weevil,73973111b04346d9c7a9630a64f37fa9
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162155 (Custom) (Custom).jpg,Cutting Weevil,8fd7e5e7728ac8250398a1b48d1484ed
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_170535 (Custom).jpg,Cutting Weevil,6475a2fa92c85dfb4d41f3b3f9cc7ecf
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135834 (Custom).jpg,Bacterial Canker,fe7e1c7ec0301db4b63d34363eb986c5
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123041 (Custom).jpg,Sooty Mould,def3f42b026d533b932b542b9576e0e5
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124058 (Custom).jpg,Powdery Mildew,3623d4718e11b42bf355c376589f73b2
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/IMG_20211027_193732 (Custom).jpg,Die Back,30d56c46a3138c3002ab846505ec80b3
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_163856 (Custom).jpg,Die Back,e94812523118a852de6ad6419773b2ee
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164052 (Custom).jpg,Gall Midge,f6c471ae87f3c8bb4be5b81db7f64ffe
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_160519 (Custom).jpg,Anthracnose,0a376d5885838d6668942e71ae208016
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162150 (Custom) (Custom).jpg,Cutting Weevil,3358974bcd0f01400baecf1941e090fc
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_160602 (Custom).jpg,Anthracnose,635d232a9769f2ddfc4f203cedf2c7b4
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_162241 (Custom).jpg,Die Back,480a2b94c956fe75a254d5975fcdd987
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_122018 (Custom).jpg,Powdery Mildew,0de8e029b27129c49b5e16aa1f1b8f49
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_134356 (Custom).jpg,Bacterial Canker,adbba2b3506a83f138598433a70aac7d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_142914 (Custom).jpg,Bacterial Canker,44ef53c4332fe12e51c50167ead32ce9
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_130050 (Custom).jpg,Powdery Mildew,eb2568a41f95c5cd103e3052679ca49d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_160512 (Custom).jpg,Healthy,42dc8eadffee36a591b4732b2a8fe20f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154927 (Custom).jpg,Sooty Mould,2fdcce18ff7e3d21f255af5fcb43a538
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211212_150000 (Custom).jpg,Sooty Mould,ecdef8139e9ffbf0863c262180572ca1
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164136 (Custom).jpg,Anthracnose,fe988e973dad0d12d039a71518c7c9a4
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_140405 (Custom).jpg,Anthracnose,78d89bc4ee693394958c7d9fada5fe5a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_161657 (Custom).jpg,Die Back,de9ce84caae5f5b53f5acbc3edadcdc3
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135426 (Custom).jpg,Bacterial Canker,608b46248dcd901f5ed4375be0e96d39
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/IMG_20211027_193553 (Custom).jpg,Die Back,aaeae2f92d8187fb4302b88bc52dafda
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_164150 (Custom).jpg,Die Back,d16347390a8cc5ac7868de21af54e003
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_123937 (Custom).jpg,Healthy,285be2703d06e578b9e3402597c00093
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211011_133205 (Custom).jpg,Anthracnose,9417ba369f8198986a8f6f091ecfd8c4
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211011_134632 (Custom).jpg,Anthracnose,ceb1e7df8bf71a3a5f8aec84769dbf27
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_160831 (Custom) (Custom).jpg,Cutting Weevil,f15ba562dff13f0add48eb46b8f839c7
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_121955 (Custom).jpg,Sooty Mould,0c14e4f611fde8d0b594ce743bcc2c1f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140519 (Custom).jpg,Bacterial Canker,ae4b438cd936b95fca54ffcfaae6545b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_130003 (Custom).jpg,Powdery Mildew,88838263f629f8575dba08661611fd6a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/IMG_20211028_002858 (Custom).jpg,Die Back,96e31c09a61bf88ba8bf3853f42f4629
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211008_124249 (Custom).jpg,Anthracnose,e6073acb832265280c0deca5c8198282
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/IMG_20211027_193419 (Custom).jpg,Die Back,1b1cf51594abc1b1a306012d8c5592fb
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_142847_1 (Custom).jpg,Bacterial Canker,8d2aba162e20cd804702b8eacc49aa99
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_161818 (Custom).jpg,Healthy,60d363c37e5914ed2368ee36416cd438
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_120859 (Custom).jpg,Sooty Mould,1a09ae007ba9bcf9d7b5b4409be50e89
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162502 (Custom) (Custom).jpg,Cutting Weevil,07523033633ed2b62044c82dee9f2f6e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211011_134007 (Custom).jpg,Anthracnose,c651fc9e5a7daa7b0f14dcd4de8572b2
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161424 (Custom) (Custom).jpg,Cutting Weevil,fb60d3f9a030e303e7dec375afcbed64
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164312 (Custom).jpg,Gall Midge,3b3d8c535dbc0c8103bfd82f722dbd01
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164659 (Custom).jpg,Anthracnose,90da27b9e800c6d74f8170e8ad9e3191
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_142759 (Custom).jpg,Bacterial Canker,3970f2dbf687b38f112ed5fdbc0efb9b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_160721 (Custom).jpg,Healthy,08a15be1aeb938970b45c25da8ca26d8
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_124102 (Custom).jpg,Healthy,7fbab2eec5dcfa477e6baebefc436ca0
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164651 (Custom).jpg,Anthracnose,b36653a296777a7a578bb35ea604a14c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_134656 (Custom).jpg,Bacterial Canker,dc5a0688a15b69e8ba61d6121ecd5e24
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_161849 (Custom).jpg,Healthy,cbece8f276840c3a87b94d9d9dddcd4e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_161204 (Custom).jpg,Gall Midge,8728e39687350edbc539b08d768c8512
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_130024 (Custom).jpg,Healthy,54048f3ae1ddf95560f110f83caaf377
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_162503 (Custom).jpg,Anthracnose,937b0af14f53ada2e368a34945da69e8
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164443 (Custom).jpg,Gall Midge,5a5fcff8d99fb4c8d7af6b2c7cd4f419
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_121723 (Custom).jpg,Powdery Mildew,ebeb9e8d2f2ba685389fdca66079482a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163947 (Custom).jpg,Gall Midge,43f7ba1dca21b085190e9d1ae79c13fd
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162502 (Custom).jpg,Cutting Weevil,01968a21cf3bbd51378d383ed8ff9d47
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_161753 (Custom).jpg,Healthy,864a9019a941fadc9ac606f2d5d992d2
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_165537 (Custom).jpg,Gall Midge,44b204cddc7f211f2f0cd83ff4d8cd3a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135927 (Custom).jpg,Bacterial Canker,1df13796b4d7849f6cff92e414b00adc
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_134710 (Custom).jpg,Bacterial Canker,a15658580ea3a2191628224181573e70
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_122456 (Custom).jpg,Powdery Mildew,980a90c67c2cc6ec362b5037354c8ac2
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211212_145257 (Custom).jpg,Sooty Mould,7f70c656429b3aff9fa23d4501ee2fe7
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_161655 (Custom).jpg,Anthracnose,2a283929878612a031004a10e86c1440
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_160434 (Custom).jpg,Healthy,9b77cdf69cd58fff2418c8c3b97de30c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122658 (Custom).jpg,Sooty Mould,63fe8a1fbaf287cb306f68f1b8d03cd2
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162537 (Custom).jpg,Gall Midge,7f3a3d8202b8b1c3fed367b441b28c70
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164126 (Custom).jpg,Gall Midge,2e9b9d0d1f250ebeb6e5de140c3f5bbd
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161952 (Custom).jpg,Cutting Weevil,388d625ee8e7a714ae7e1fd730c47329
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163104 (Custom).jpg,Gall Midge,9238c66c2165015efa89bfb840233fc3
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122746 (Custom).jpg,Sooty Mould,272ec5460cad85136c5dde621cb2a7dc
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135640 (Custom).jpg,Bacterial Canker,a265321e2bfbe7d7eba6cf669abe16d3
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_161226 (Custom).jpg,Gall Midge,0cac76d351cb38688b11f6c66cdec833
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154811 (Custom).jpg,Sooty Mould,451d7b2a50e5afec10b0f2106d8ba270
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164222 (Custom).jpg,Gall Midge,363490b6f025f2bff25e44ab8ad3045d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_165826 (Custom).jpg,Gall Midge,f74218ce68bfc61695134fe38c3a21bb
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211008_124457 (Custom).jpg,Anthracnose,3d8fe8c506ef3c9aa5abcb2718e647a1
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135721 (Custom).jpg,Bacterial Canker,654948d64385e286171684e9b130f286
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211008_124907 (Custom).jpg,Anthracnose,ca9c0f7e4fb96511314ca52dbec2c144
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_130120 (Custom).jpg,Healthy,f899136ef1245d61d511fd90075d510d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_162334 (Custom).jpg,Healthy,b7e2f5b07263bf73ef1b0d10ce627897
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_124641 (Custom).jpg,Healthy,716d2d9639ae89a15f12d7cbe475c62c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123221 (Custom).jpg,Sooty Mould,dd7832787767c4cc655a61a4e820c662
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211212_143213 (Custom).jpg,Sooty Mould,89d30dbf6ebcc0f43c9a3e51da2c93fd
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_162458 (Custom).jpg,Anthracnose,54d3bd74eee04a2b1b7d7b088dbc484a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_161717 (Custom).jpg,Die Back,cfe68bff8b1c675f36e20e80c870f00a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_162736 (Custom).jpg,Die Back,07d081c2269dedda4a5c26124d4732a4
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_163903 (Custom).jpg,Die Back,a990109c3f789728de1cb156da106c22
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162419 (Custom) (Custom).jpg,Cutting Weevil,7be1c9940ffd831b49f2d625e24cde00
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_123258 (Custom).jpg,Healthy,cd206f1019585db1996dd5fbf838952f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_143139 (Custom).jpg,Bacterial Canker,d582d550419809b71648420fa44b954e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_162105 (Custom).jpg,Die Back,629f14074861bced02c4c5face580576
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211011_171151 - Copy - Copy - Copy (Custom).jpg,Anthracnose,13c71fab9f5b8f269ca6c25e24280893
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125053 (Custom).jpg,Powdery Mildew,f4af32ab294fafcf843f15d57aa46274
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_162102 (Custom).jpg,Anthracnose,fd35201694625879ff903fcac082c16e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_155437 (Custom).jpg,Healthy,e100bd820c5c2cef78245a21d87c28fb
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_160425 (Custom).jpg,Die Back,5c28d52c98cfdda234ccf483c58aba44
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_161928 (Custom).jpg,Anthracnose,3b9588e9b7ce49ded190948a1dfb9a9f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_160611 (Custom).jpg,Healthy,04b1cba17a1567a6184c2257dcfd7c11
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_121253 (Custom).jpg,Sooty Mould,e3ebc2d274bd556f8ff046851282b85c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154937 (Custom).jpg,Sooty Mould,447110542825dc6d9c5ea8bb61e641c4
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211011_134057 (Custom).jpg,Anthracnose,5c0505d46e6f050752085ea387936bae
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124638 (Custom).jpg,Powdery Mildew,86755ce0509007433b2649ef7a20ee43
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_170029 (Custom).jpg,Gall Midge,93ab52afc9c95a6dd468c37923b0f07c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_122032 (Custom).jpg,Powdery Mildew,0023dfe361a16a85aff1d8b1a8eeb8e5
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_160908 (Custom).jpg,Healthy,b86a9da85b5e973d2144d28a53bd2ea8
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_160444 (Custom).jpg,Healthy,4a9612f126e3a6648fbf99e2dd44ac23
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163306 (Custom).jpg,Gall Midge,9261ac56a0ba9ddbf22ef98aa2ec569b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125326 (Custom).jpg,Powdery Mildew,ae669d414f68784cd942afc636cd687d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140056 (Custom).jpg,Bacterial Canker,46307a97a2448baf21b820ce4d5991b2
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211212_143228 (Custom).jpg,Sooty Mould,d70d2d617279322e0a9ae1a5041a4559
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_122133 (Custom).jpg,Powdery Mildew,714dddd01884e3fb6741a02d80d2955c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124022 (Custom).jpg,Powdery Mildew,115bcd3e2e9cb40164e6314d21045e3d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124903 (Custom).jpg,Powdery Mildew,b2f57c4e599ec9c1b79f2dabf778c582
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162840 (Custom).jpg,Gall Midge,4b9de539c09506c3d09619a49c442a3f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154416 (Custom).jpg,Sooty Mould,0b1240e5cca54322c53a625f07b95bd9
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_161321 (Custom).jpg,Gall Midge,1a07fafa98c51eb0bcfcc9673787bcf0
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211212_143159 (Custom).jpg,Sooty Mould,cd1259e9b1e73a851df2c23d516ce2d0
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_142814 (Custom).jpg,Bacterial Canker,300738181aa96119d73b12610d0fc3f6
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211008_125102 (Custom).jpg,Anthracnose,a648b9dc89440aa5bf3df679c05def4e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161610 (Custom).jpg,Cutting Weevil,1f5d74b8f11b48be9b87c282f26b52f0
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211011_134655 (Custom).jpg,Anthracnose,050c4dd6214996083498658b98fb7d93
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_155045 (Custom).jpg,Healthy,806b173e5680023a82866073f866d1af
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_123852 (Custom).jpg,Powdery Mildew,c1b7b231ca1273f5f62b316215154f74
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122655 (Custom).jpg,Sooty Mould,c7f16376b549e152eefeec91a2020495
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_164415 (Custom).jpg,Die Back,9e95fef21d784260bf184654cb18be91
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161833 (Custom) (Custom).jpg,Cutting Weevil,e62ea22f12c8de7233e8e5b3b335a81c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_163107 (Custom).jpg,Die Back,20e1e92fcd320de3879bb7d48fa9925e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/IMG_20211028_002836 (Custom).jpg,Die Back,dd0dcd0ffb5412e322817bec56efa7f8
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_123622 (Custom).jpg,Healthy,cdb4527983c851b963ea51f7f244307c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_121948 (Custom).jpg,Powdery Mildew,7e3cb27ad1ec714c1d72176263c0ff8d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162125 (Custom).jpg,Gall Midge,35e8ea22b9dbd2964a369a986444838e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_161502 (Custom).jpg,Gall Midge,1fda42543d4da2b0648bdbda03381fcf
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_161101 (Custom).jpg,Gall Midge,076f6c68222047e0d72142f447688f0e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211212_143220 (Custom).jpg,Sooty Mould,710aedd6b7e7e4f13f515a8a1d392ce0
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_162338 (Custom).jpg,Die Back,a685ead3b84be52741b928c180bcc1be
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140444 (Custom).jpg,Bacterial Canker,887ba0cc537416c139b7394903650226
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_160958 (Custom).jpg,Die Back,d8e91236065704e11aaad341fecdfd48
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/IMG_20211027_193515 (Custom).jpg,Die Back,10536415f9c38e9e1dd86a7e8a79ce46
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_164147 (Custom).jpg,Die Back,6d7af1fe2f5e706bf6257e15e873a2a3
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_121913 (Custom).jpg,Powdery Mildew,252478079102d4dc6cdf89c69f92f313
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161413 (Custom).jpg,Cutting Weevil,ca5fd71ff8d7543e62067ca310f46d76
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211212_150314 (Custom).jpg,Sooty Mould,96c97fdff34a0b104891fe1e35d87891
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_161949 (Custom).jpg,Healthy,fa9c555217249984e86fd79e7f88ee45
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_162146 (Custom).jpg,Healthy,9aa7fc85c71b3a1152a64cf49ba1e54c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_161149 (Custom).jpg,Healthy,5a307ff7fb7b99000174241edd6ea24b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161904 (Custom).jpg,Cutting Weevil,a8389a432756166c477128d5fe119596
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162058 (Custom).jpg,Cutting Weevil,c5e3d5a0b48b62b625f862f2e7ec2d8a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_155348 (Custom).jpg,Sooty Mould,08e311d0a7046183eef1eff2b9f047da
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122023 (Custom).jpg,Sooty Mould,baaf6b9c3fbab06084b82ff5e687a6ef
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_160612 (Custom).jpg,Anthracnose,b70180f72d8bbf0ae83ad5ba140448a3
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_161900 (Custom).jpg,Healthy,0e9a27fa49bcffe9f84d04be29f00b46
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122950 (Custom).jpg,Sooty Mould,963cad4cb648eff1734a308bb45e50db
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162501 (Custom) (Custom).jpg,Cutting Weevil,fb0bb55990f6667c700ff49286950b4d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_160618 (Custom) (Custom).jpg,Cutting Weevil,b649abb7b03aa3243f835de6fe188d19
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/IMG_20211027_194758 (Custom).jpg,Die Back,f178153ef2b6b31603b1e826a7a12079
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_161639 (Custom).jpg,Healthy,62569f87e037926bd0eb3b627c195c95
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122926 (Custom).jpg,Sooty Mould,020565e091429fbf6053555eeadcb7fc
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162937 (Custom).jpg,Gall Midge,6dc89bef8bc52a69d1572db729663d84
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162625 (Custom) (Custom).jpg,Cutting Weevil,94f6c19f3b34a1d103222e6362f379c7
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_160448 (Custom).jpg,Healthy,75f0eb13f2d0591d858ed823d5675b65
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125321 (Custom).jpg,Powdery Mildew,372314411b822b736c4cee89d0ac663a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161852 (Custom).jpg,Cutting Weevil,66735640b75ff598968263adec84af4c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211011_170700 (Custom).jpg,Anthracnose,fa5ebe1e2aca0bbb57abf1657ec4b78f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/IMG_20211027_194857 (Custom).jpg,Die Back,ac62a3902c4707ee11793e692bfc567a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140547 (Custom).jpg,Bacterial Canker,f7a66caa86b983fd8c206172232f0d24
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163818 (Custom).jpg,Gall Midge,e9a2b6e724eb683ea45a602cd5f37f5c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161605 (Custom).jpg,Cutting Weevil,7fe2513c8531ab7722c61daab65a0019
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122239 (Custom).jpg,Sooty Mould,63421d32a4ac77048de117a9a29f590f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_125051 (Custom).jpg,Healthy,5d34b9dee24a1ae70ab617c71f3d5c14
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162617 (Custom).jpg,Gall Midge,134302395f6df7a87096b7229dd8c8a8
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154906 (Custom).jpg,Sooty Mould,a344fc36bb1855903c26e285c31bd80e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161605 (Custom) (Custom).jpg,Cutting Weevil,c3dbb213e4386a310e778648579a829a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_123910 (Custom).jpg,Powdery Mildew,c847cefdc8558f6fad52eb275baffb82
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135534 (Custom).jpg,Bacterial Canker,86e6bff4052b6b52c99f1a44c6569cca
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122045 (Custom).jpg,Sooty Mould,4b2884cf4c8b1ce5cd054f0b2b2bc3e2
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_143157 (Custom).jpg,Bacterial Canker,3cd90589d9204bef2e5780ed9b179ee9
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_165608 (Custom).jpg,Gall Midge,9465da9457dc0df8c880a118022f1864
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/IMG_20211027_193558 (Custom).jpg,Die Back,aad58d18495e15b082d1d50f3fe8074c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211212_150321 (Custom).jpg,Sooty Mould,88dec118b64887d9b59aa982ebb17e7a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_121236 (Custom).jpg,Powdery Mildew,242e706ad4ee53177b031c61b988a208
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_134713 (Custom).jpg,Bacterial Canker,b6f2bc743ffe4ea6a30529c365fb571a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125040 (Custom).jpg,Powdery Mildew,a453b275df4d261fd8ab412af1c4c6ef
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161607 (Custom) (Custom).jpg,Cutting Weevil,576236fed0c9ef5b469d25f2e9611620
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211011_133426 (Custom).jpg,Anthracnose,8d6caef474bc4f36afe7ae4cb54c283b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_162109 (Custom).jpg,Die Back,73b6b8588ac5444086391076f36f9c33
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122059 (Custom).jpg,Sooty Mould,02be3e009d1c54f1bf21b53eae07bc6c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_140304 - Copy (Custom).jpg,Anthracnose,6a11ee0ad110bfa36ec199edcd5fef37
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_153429 - Copy - Copy (Custom).jpg,Anthracnose,1ee21f1d5b6ee31c744a8f727ad01f4d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_123456 (Custom).jpg,Powdery Mildew,f6e56b9d69b905a0cb920796250f676d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211212_145215 (Custom).jpg,Sooty Mould,3370f1baa26caaa9509a45e937f102e1
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_134613 (Custom).jpg,Bacterial Canker,6a8bd338fc997e4e8e2470fce3d9ce7a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154323 (Custom).jpg,Sooty Mould,b358efd9591eb446511ea51b83d04d4b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141524 (Custom).jpg,Bacterial Canker,bccfc44e83c37355c927b11ec25f0e4a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_160834 (Custom).jpg,Healthy,35bd03ef99a8df452ed665bfe4536a80
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161142 (Custom) (Custom).jpg,Cutting Weevil,a2aeb6b9bac0757c35dd4304a73652dd
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_160612 (Custom) (Custom).jpg,Cutting Weevil,28b64ae2a3eeb8d17322402e93d62ac6
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_160118 (Custom).jpg,Healthy,ff39dde6f5f0ab05f659f221bf91e55a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162125 (Custom) (Custom).jpg,Cutting Weevil,4ad495e7e28408f118b80b412a99647e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141848 (Custom).jpg,Bacterial Canker,3a442bbd71997d32b52f1d07fdbf3731
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_122219 (Custom).jpg,Powdery Mildew,20886cff9d7c2b673d920686171502be
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122543 (Custom).jpg,Sooty Mould,61bec43dedee53af15e0237a621deaed
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164211 (Custom).jpg,Gall Midge,055206728a11bf00b74f91d76eba4b7b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_160821 (Custom).jpg,Cutting Weevil,053213b30b20442a2cbed4354e95fe03
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_142743 (Custom).jpg,Bacterial Canker,32c2ba28590121c202c61fbce20751f4
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162354 (Custom).jpg,Gall Midge,9267b68bf71b55631faf4b68238609ea
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_125824 (Custom).jpg,Healthy,09b6d95e1709789abab61705fe4d65d5
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_165815 (Custom).jpg,Gall Midge,2be963a09d59e8984bb355bc354bf1d4
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164148 (Custom).jpg,Gall Midge,8c9cbf3cf4c3567f76a956153183e900
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_140624 (Custom).jpg,Anthracnose,d8346eab6405d90cb7ad0142222311b8
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122030 (Custom).jpg,Sooty Mould,f217981d0238db94392ad771bf03c09b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_162425 (Custom).jpg,Healthy,f1481e1efffd91d3cb5d90ac65387c2c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162242 (Custom).jpg,Gall Midge,bb6e0a7425966a9afc5b2405ceb4e4cf
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_133554 (Custom).jpg,Anthracnose,6d0d319a175a1ec09802c8b6306f7ae2
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140429 (Custom).jpg,Bacterial Canker,f9cc8dcd67a589c97c409999ccfb18c0
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/IMG_20211028_003503 (Custom).jpg,Die Back,c014f6a95f011de3c76e3a2e67d1737c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_164901 (Custom).jpg,Anthracnose,4943f68fbfbfddbba0644f3120a33584
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162509 (Custom).jpg,Gall Midge,43f2afcdf235a78bb344775eab9e11e6
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135221 (Custom).jpg,Bacterial Canker,42204295283420fb89cb228e3bd402ed
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161207 (Custom).jpg,Cutting Weevil,6bfe9e6be98648658bf0d62d2e556b08
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140001 (Custom).jpg,Bacterial Canker,8b47973e47a7ef2e704644f83d13093d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154608 (Custom).jpg,Sooty Mould,43051761a837a422565e42475e7f5f42
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140522 (Custom).jpg,Bacterial Canker,5717a3be074ae6fcd41caea5becefa6f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/IMG_20211027_184024 (Custom).jpg,Die Back,2cd1dacfc57c65e303bf2a0e0b5c0371
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211011_133751 (Custom).jpg,Anthracnose,e5043c9caa14470eef16c192edde81d7
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_161702 (Custom).jpg,Anthracnose,702a6a28c3e92aa65c951102088d62ad
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_155507 (Custom).jpg,Sooty Mould,e82925985e3107b2c1a93b28ac42d183
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_134352 (Custom).jpg,Bacterial Canker,9b5fda801a341be7a2c173b25d42a473
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_160330 (Custom).jpg,Healthy,3da9e225b5fcad91091a13a0c6177c14
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_162745 (Custom).jpg,Anthracnose,6bdaf7b93b37fb64e5d1f27721f52bc7
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161452 (Custom).jpg,Cutting Weevil,8557ee64e5665c435cf05dc92951bba8
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135211 (Custom).jpg,Bacterial Canker,c5dfc89f685dc1dd30249b2a18ac31f7
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_122218 (Custom).jpg,Powdery Mildew,e2de87525b29fadf0658554d71c75fc3
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125821 (Custom).jpg,Powdery Mildew,fd244b3a1bf0e51d037ad2104fe3f07c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_121910 (Custom).jpg,Powdery Mildew,b5038d7627f9d3f9181ae638fec7017f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211008_125112 (Custom).jpg,Anthracnose,6208b48a5930fd9b006885c79aa43241
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_121722 (Custom).jpg,Powdery Mildew,dd5e25c63e2097f181dbbea12bc8a326
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161424(0) (Custom).jpg,Cutting Weevil,e508f5848b06e8993fd9f85c76a660a6
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123608 (Custom).jpg,Sooty Mould,dda1376d2e218d3914bf7f3de5d07e55
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_161143 (Custom).jpg,Gall Midge,f83b644f227d78818d576d7ebc258433
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_155455 (Custom).jpg,Healthy,3ce9921b683a8536e21b54f7ef69267f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_161108 (Custom).jpg,Gall Midge,b670d3023d4918608adb47640da813a1
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_162904 (Custom).jpg,Die Back,b6495087d54db0dbfb0fa3da7c0659af
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_121434 (Custom).jpg,Powdery Mildew,76b35dd07a6dac1f476704f6ced163e9
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140938 (Custom).jpg,Bacterial Canker,5c6325a4201c1d60440e73a7183e599e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122653 (Custom).jpg,Sooty Mould,ab9ca131506e0fab1052b572f717b2e4
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211008_124310 (Custom).jpg,Anthracnose,d67e2bec020c292a19fef81c55e7adee
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_160910 (Custom).jpg,Die Back,8df10fc53c57dd8e482e93c63d776d32
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_163859 (Custom).jpg,Die Back,02eff594b47ec65e2dd525e636b786bc
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_161529 (Custom).jpg,Gall Midge,a26e837b9362899d86d95740d86b0e44
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211011_133436 (Custom).jpg,Anthracnose,970bc259971cc90bf22904a36fb9b67c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_160758 (Custom).jpg,Healthy,473da050ec10cfe9ee4e3e28af540c4b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_160621 (Custom).jpg,Die Back,239660d4f663087cf61529f6a9157cce
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161207 (Custom) (Custom).jpg,Cutting Weevil,36a1bebdf13ff9f826909e4541875e71
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_142050 (Custom).jpg,Bacterial Canker,c9eb0438b9ca3a428d684d2cacc4334c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_120933 (Custom).jpg,Sooty Mould,54a3b1bb204cbae735605443068379c5
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125945 (Custom).jpg,Powdery Mildew,98459eb07fe52269b5ecfe76a31604cf
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122411 (Custom).jpg,Sooty Mould,635e41e4a54933fe4da1feebedc8ea50
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_162850 (Custom).jpg,Die Back,c3f7e9ec3da26e68e9b4066fd2eebeb4
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_160747 (Custom).jpg,Die Back,48f0f17a919339e744165996d73ed091
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_161050 (Custom).jpg,Die Back,9921106d34b7c29a9ca09413b556c7fb
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162125(0) (Custom).jpg,Cutting Weevil,7f020768cb66dd5c142372b3de0067b1
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140229 (Custom).jpg,Bacterial Canker,22b4bb1b0bec20cfaf7c28389b50dc79
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162127 (Custom) (Custom).jpg,Cutting Weevil,9d81f0e2af7e3a95dc51b363fadbb636
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_152923 (Custom).jpg,Anthracnose,2bdfe1a063ea7ae82309375752903a15
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/IMG_20211028_002122 (Custom).jpg,Die Back,c4eae6533509abb6aa63249b4ab840ad
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_161723 (Custom).jpg,Die Back,5701f5912ad22ecbcd0edc6985c2dc0b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162434 (Custom).jpg,Cutting Weevil,bcae3f63c6b2586c7f9428500ddf03cb
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122947 (Custom).jpg,Sooty Mould,caa9e2cd9ccb4cfe9c4f62d5ef0e2d43
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/IMG_20211028_002906 (Custom).jpg,Die Back,8b531d03631b5bbeb5ae0875d577cc68
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164303 (Custom).jpg,Gall Midge,5a774807574aad6fc3d7dc2191c7b74b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_164440 (Custom).jpg,Die Back,c7e33475d7c8f5e921066098f729ee2d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161656(0) (Custom).jpg,Cutting Weevil,ebcbf4a7e725d81469912048170ba1cc
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162634 (Custom).jpg,Gall Midge,b4365874d0708d0a5baa348481111d8b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_160852 (Custom) (Custom).jpg,Cutting Weevil,c8958d9d20ca52151eb2dd8ede1e4cb5
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_170247 (Custom).jpg,Gall Midge,0e76adcd8df52344d76101df779ee170
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_165552 (Custom).jpg,Gall Midge,8330e5b8f3118ec6f1535b66969f4400
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_120807 (Custom).jpg,Bacterial Canker,b467557f86838ea7caa571d4f961a28f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211011_170824 - Copy - Copy - Copy (Custom).jpg,Anthracnose,ff1856ff3fac743024c728f83f832d19
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211011_133407 (Custom).jpg,Anthracnose,b904fc9921fcb2fe65c1ee59904d07cc
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_142627 (Custom).jpg,Bacterial Canker,da12e72053741aba2e56911e54b76144
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161243(0) (Custom).jpg,Cutting Weevil,02d606ce964e83f2edcaf1b5c28d2b05
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_123737 (Custom).jpg,Sooty Mould,c001eba90e03992d0dd4b0e0e613438f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_155342 (Custom).jpg,Sooty Mould,7d725536b132e930c20246d740014c73
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_155235 (Custom).jpg,Healthy,a058ecf70b7ec679a5b00f0b2fa0c00f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_155831 (Custom).jpg,Healthy,1e17980847c0e9d23b7020cee22e7d19
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161610 (Custom) (Custom).jpg,Cutting Weevil,3f4653f4393a20eee98135600c75b0e0
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_124733 (Custom).jpg,Healthy,a195ead2bac4466ccf11d8856630909a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_143716 (Custom).jpg,Powdery Mildew,8cb294a07ca0f2a9aa9c1e9889144372
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164254 (Custom).jpg,Gall Midge,988f75829c965963145dba9c07e85b8f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211212_143230 (Custom).jpg,Sooty Mould,27bceff00e3bee5ec15e2a797a9d732a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_160824 (Custom).jpg,Die Back,2e3c5c45eb7554a090e5b768e1b907b6
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135258 (Custom).jpg,Bacterial Canker,3c8ee4703fd68c62f6efffbda69a089c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161657(0) (Custom).jpg,Cutting Weevil,c6c44423cc3cf8c02c61cb412b49ae7c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161916 (Custom) (Custom).jpg,Cutting Weevil,7b5c34e143d21b5403366f2ec9719d9a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_140253 (Custom).jpg,Bacterial Canker,d95ed273bcc91bf3f6a2057a0bd98093
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_160532 (Custom).jpg,Die Back,1d48dea5559c01fe88f2f2a627929c78
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122517 (Custom).jpg,Sooty Mould,49640fb82558e3bdf7a5cde412d7b755
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_140417 (Custom).jpg,Anthracnose,4bf4756e444e5bd546796896553224c2
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_170032 (Custom).jpg,Gall Midge,54d935364d968cb2a1414d76f319ac13
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_155719 (Custom).jpg,Healthy,2f2e8cd877b70accb2f2ebd2c7121a3e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161641 (Custom) (Custom).jpg,Cutting Weevil,5236c6dcfb5867a682c449516ef0fce7
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211011_134634 (Custom).jpg,Anthracnose,a29541c4ed716471f68e8b676d275238
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_153406 (Custom).jpg,Anthracnose,7b71da33feb7c0595474db355ba727f4
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211011_170702 (Custom).jpg,Anthracnose,19beb2c9e3e4def777ee487ad618bd43
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164200 (Custom).jpg,Gall Midge,0d095ed1a456225a0207f8fbdb635323
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_153129 (Custom).jpg,Anthracnose,3fd50e1f86bc6c51cfc0f275a3ecd5f8
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_154915 (Custom).jpg,Sooty Mould,01af6d963b04298a0f4c83bfa657cdea
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_143342 (Custom).jpg,Bacterial Canker,2c432c4d943d734e068a0bbaa831d760
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_143134 (Custom).jpg,Bacterial Canker,5b0b79043d9f660e7147cf4491132a0f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141126 (Custom).jpg,Bacterial Canker,9b98bf1bdc2211560f01905a08acf30d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_153216 (Custom).jpg,Anthracnose,de65111d805603d02143b60dbe86ccea
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_123247 (Custom).jpg,Healthy,025a1eeb680b0c997af3c4e3dc30b537
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_140350 (Custom).jpg,Anthracnose,1977bd8ddec87fd415995c635bb6cd23
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125910 (Custom).jpg,Powdery Mildew,d1769310c4f6cc69fd4884050934ef82
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_163018 (Custom).jpg,Die Back,8fcb8d64f840c86c84b4d77ff89d45c1
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_160558 (Custom).jpg,Die Back,7a48589c44690388f9628e53175df85d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162433(0) (Custom).jpg,Cutting Weevil,132412824fd71b43985c6f076addb24d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_165446 (Custom).jpg,Gall Midge,1db6c85173827dd4b4a1fed5017ba8d1
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_162415 (Custom).jpg,Die Back,b2b74dc7d4e537dce6ba06320cdc460c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_160708 (Custom).jpg,Die Back,4e48865e3d56767f3fcf9fe1560996a5
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_130032 (Custom).jpg,Powdery Mildew,029661c31be4e0b8b805f9cd6eb08378
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211212_145316 (Custom).jpg,Sooty Mould,9b83b9f9f349680f672905952316dd7b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161413 (Custom) (Custom).jpg,Cutting Weevil,5a0c75d91825460c23e2b894f07a9b04
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_143349 (Custom).jpg,Bacterial Canker,55865e1cd26ddf3c05cd1ff3e3496ebf
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_121115 (Custom).jpg,Bacterial Canker,a4c1f8d5c4bdbc7fe0f882fc0e3ad01b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_140515 (Custom).jpg,Anthracnose,20b15e1a3ace8c2963c4ade28c9b0301
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_170252 (Custom).jpg,Cutting Weevil,3df80748c6c0312acaac534d446d7537
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_164511 (Custom).jpg,Die Back,5c60b25a35e0ae0b6e8de7a3e52ab15a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_165443 (Custom).jpg,Gall Midge,a12f18e10df15e6067a62ab6afb4ddbd
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124055 (Custom).jpg,Powdery Mildew,5f0acb32fd1897a8e2931112b3808d59
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211211_155357 (Custom).jpg,Sooty Mould,be239382ad164ee3492f41a483f56a6f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_153404 (Custom).jpg,Anthracnose,4040999c8ded41c99fe6a93f4c50fc05
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_160846 (Custom).jpg,Die Back,848244a22f1faa6ed5e52060ce4c0361
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_161620 (Custom).jpg,Die Back,fe25a944ae944f24e3bcf64bb5c5e42b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/IMG_20211028_003109 (Custom).jpg,Die Back,57bef9098c1c27eb83358fb36c8cbcb3
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211212_143104 (Custom).jpg,Sooty Mould,70a5f623d27af45b11f5837aa4547eed
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_160312 (Custom).jpg,Healthy,001dd1838af7e8bfa2da1c117beee1fc
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_143047 (Custom).jpg,Bacterial Canker,9f94348c0eca4fff43c0320faad4d9a3
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_120339 (Custom).jpg,Powdery Mildew,669999b284856e55de8a4a6cd8fed02c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_123542 (Custom).jpg,Healthy,ea251218982ce2edd90ec8fdfd8e82a6
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122715 (Custom).jpg,Sooty Mould,f8524eff7e6744c5a3483b3cb3214197
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124440 (Custom).jpg,Powdery Mildew,8c5560d04667c8c054fe0dae8009174f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_142856 (Custom).jpg,Bacterial Canker,36299b192b7e344cf16b92f8fd20fe7c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_163714 (Custom).jpg,Die Back,b8152559b6e08af7e4cff6e01b202980
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_120849 (Custom).jpg,Sooty Mould,bc55b0c5b0cabc4fc371e1441eba9cdd
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_123310 (Custom).jpg,Healthy,83047a1bb900fd428f30f7cbf69f6aab
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_142919 (Custom).jpg,Bacterial Canker,4ad2b9a92e1dce4aa99b930c55cf9063
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_134707 (Custom).jpg,Bacterial Canker,cad07ab6aa2806ed0d7a88b678fd93b5
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161425 (Custom).jpg,Cutting Weevil,d1d121e24710c51f7232995b706fb5b2
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162227 (Custom).jpg,Gall Midge,11967b99e666e99ca0cbe2d7e4fab714
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_161340 (Custom).jpg,Anthracnose,3afd90b78fc03b868ca9a07dda113e0f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_121410 (Custom).jpg,Powdery Mildew,7d565c0d9be79eb0031617a23861221d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162131(0) (Custom).jpg,Cutting Weevil,fd8c651feb4d4ab086cdac11e5391904
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_161412 (Custom).jpg,Cutting Weevil,450d0293d85a6f49ff641c81df030975
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_124026 (Custom).jpg,Powdery Mildew,bb19df37e34a63d53b8119ae04675201
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_125059 (Custom).jpg,Powdery Mildew,0b8278a8ba634557a765c49d40727f0e
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_122136 (Custom).jpg,Powdery Mildew,883e5ad00d5e1694e8136128e485d2e5
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_142734 (Custom).jpg,Bacterial Canker,cf4a7b683900151108781743a9922da3
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_163848 (Custom).jpg,Die Back,e8b8154d49cd06adb1ab0665cd406df0
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135041 (Custom).jpg,Bacterial Canker,34f50b0ef0bef33b410c43951e0d713b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_134815 (Custom).jpg,Bacterial Canker,9abb7d7450a814cf7afe989c6dcf063f
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_135856 (Custom).jpg,Bacterial Canker,b962f83bd518b53b2ab3880e6d65bd0a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_161339 (Custom).jpg,Healthy,069a2cd99c2b10d86aa32684b726b6f1
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_163930 (Custom).jpg,Die Back,bdc30d8a916ef396eaa910df9c72df5a
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211011_134707 (Custom).jpg,Anthracnose,aef2f93530a0736fef78507f1bd984cb
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Sooty Mould/IMG_20211108_122104 (Custom).jpg,Sooty Mould,06579da2f4f1b47d2cbc1244d9b9df68
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_164026 (Custom).jpg,Die Back,1e1caa5fd652414b41cca80099648981
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Die Back/20211129_162541 (Custom).jpg,Die Back,21ab88ae5bddf0d73a789a1bed87face
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211011_134710 (Custom).jpg,Anthracnose,2c6a1220600eabce657cf0597282afeb
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_163803 (Custom).jpg,Gall Midge,7d524cf4fd4897102a64818e872f3d7b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_125504 (Custom).jpg,Healthy,37937093d63129a4efded6609f8abe9d
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_162844 (Custom).jpg,Gall Midge,01ada0dd620ee4df0d7d691d8e1f47d2
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/IMG_20211011_165141 (Custom).jpg,Anthracnose,dbe9d1c3724d430a0054f84800cd840b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Gall Midge/IMG_20211106_164425 (Custom).jpg,Gall Midge,483f0e2bf95cf1e2346ab9cbbe134f94
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_123639 (Custom).jpg,Healthy,a2a40513ad7efb54552b43d38244ab22
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_160831 (Custom).jpg,Cutting Weevil,b74589f6fcf96039a9a72a3ab21ca429
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/20211109_121458 (Custom).jpg,Powdery Mildew,c8e45aca0217a47d6154de2ced567885
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Anthracnose/20211008_124302 (Custom).jpg,Anthracnose,10ddaf0b300e2582f63e20e687bc8780
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Bacterial Canker/IMG_20211106_141649 (Custom).jpg,Bacterial Canker,47be6eacd2459204f26e57ffe24e156c
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Healthy/20211231_161719 (Custom).jpg,Healthy,ac67edc926dfb3575db40217d245751b
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Cutting Weevil/20211011_162433(0) (Custom) (Custom).jpg,Cutting Weevil,f38aac045a6c4b4270aeb54bd385af30
+/content/drive/MyDrive/MediLeaf_AI/Dataset/MangoLeafBD Dataset/Powdery Mildew/IMG_20211107_115706 (Custom).jpg,Powdery Mildew,1335b45e0b37a304eca542c3de2dfcdd
