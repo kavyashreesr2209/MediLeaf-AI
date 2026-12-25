@@ -22,10 +22,23 @@ load_dotenv()
 # 1. CONFIGURATION
 # --------------------------------------------------
 
-DEFAULT_API_URL = os.getenv("MEDILEAF_API_URL", "http://127.0.0.1:8000").rstrip("/")
-REQUEST_TIMEOUT = int(os.getenv("MEDILEAF_REQUEST_TIMEOUT", "60"))
-XAI_TIMEOUT = int(os.getenv("MEDILEAF_XAI_TIMEOUT", "180"))
-MAX_UPLOAD_MB = float(os.getenv("MAX_IMAGE_SIZE_MB", "10"))
+def _get_setting(key: str, default: str) -> str:
+    env_val = os.getenv(key)
+    if env_val:
+        return env_val
+    try:
+        secret_val = st.secrets.get(key)
+        if secret_val is not None and str(secret_val).strip():
+            return str(secret_val).strip()
+    except Exception:
+        pass
+    return default
+
+
+DEFAULT_API_URL = _get_setting("MEDILEAF_API_URL", "http://127.0.0.1:8000").rstrip("/")
+REQUEST_TIMEOUT = int(_get_setting("MEDILEAF_REQUEST_TIMEOUT", "60"))
+XAI_TIMEOUT = int(_get_setting("MEDILEAF_XAI_TIMEOUT", "180"))
+MAX_UPLOAD_MB = float(_get_setting("MAX_IMAGE_SIZE_MB", "10"))
 ALLOWED_EXTENSIONS = ["jpg", "jpeg", "png", "webp", "bmp"]
 
 MODEL_OPTIONS = ["Custom CNN", "MobileNetV2", "EfficientNetB0"]
