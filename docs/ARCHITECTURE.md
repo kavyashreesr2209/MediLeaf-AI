@@ -46,11 +46,10 @@ flowchart LR
 - **Strictly decoupled:** Zero direct `tensorflow`, `keras`, or `shap` imports in `app.py`. Every inference, explanation, metric, and saved image is fetched from FastAPI over HTTP.
 - **Pages:**
   1. `Home Dashboard` — System overview, live model metadata, 8 class descriptions.
-  2. `Disease Detection` — Upload validation, single-model inference with probability chart, three-model comparison with honest agreement status.
-  3. `Explainable AI` — Grad-CAM (Original / Heatmap / Overlay), SHAP attribution plot & stats, saved retrained XAI asset gallery.
-  4. `Performance Dashboard` — Authoritative 597-image metrics, interactive confusion matrices, classification reports, saved comparison graphs, and available training curves.
-  5. `About Project` — Architecture, dataset provenance, preserved models, and tech stack.
-- **State management:** Uploaded image bytes and generated outputs (`single_result`, `all_result`, `gradcam_result`, `shap_result`) are cached in `st.session_state` and cleared automatically whenever a new image hash is uploaded.
+  2. `Disease Detection` — Upload validation and three-model comparison (`Compare All 3 Models`) showing 3 result cards, honest agreement banner, and confidence bar chart.
+  3. `Explainable AI` — Grad-CAM 2-panel side-by-side (`Original (224×224)` and `Grad-CAM Overlay`) and SHAP attribution plot & stats.
+  4. `About Project` — Architecture, dataset provenance, preserved models, and tech stack.
+- **State management:** Uploaded image bytes and generated outputs (`all_result`, `gradcam_result`, `shap_result`) are cached in `st.session_state` and cleared automatically whenever a new image hash is uploaded.
 
 ## 3. Backend Architecture (`backend/`)
 
@@ -79,7 +78,7 @@ sequenceDiagram
     M-->>F: 3x softmax probability vectors (len=8)
     F->>F: Compute honest agreement (Unanimous / Majority / Disagreement)
     F-->>S: JSON PredictAllResponse
-    S-->>U: Result cards, agreement banner, table & bar chart
+    S-->>U: Result cards, agreement banner & bar chart
 ```
 
 Each saved `.keras` model (Keras 3.13.2) **bakes its own distinct preprocessing layer internally**:

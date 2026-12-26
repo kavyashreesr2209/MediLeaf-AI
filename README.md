@@ -11,7 +11,7 @@ Manual identification of mango leaf diseases in orchards is time-consuming, subj
 
 **Objectives:**
 1. Preserve and serve three high-accuracy deep learning models evaluated on a **leakage-free, hash-deduplicated dataset (3,979 images; 597 test images)**.
-2. Enable both **single-model inference** and **honest three-model comparison** without forcing agreement on ties.
+2. Provide **honest three-model comparison** in the UI without forcing agreement on ties (while the backend API also supports single-model inference via `POST /predict`).
 3. Provide **complementary Explainable AI** via **Grad-CAM** (spatial activation maps) and **SHAP** (pixel-level attributions).
 4. Deliver a clean, maintainable full-stack architecture (**FastAPI + Streamlit + pytest + Master Colab Notebook**).
 
@@ -21,7 +21,7 @@ Manual identification of mango leaf diseases in orchards is time-consuming, subj
 
 See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for detailed component documentation and Mermaid sequence/flowchart diagrams.
 
-- **Frontend:** Streamlit (`app.py`) — communicates exclusively with FastAPI via HTTP (no direct ML imports).
+- **Frontend:** Streamlit (`app.py`) — communicates exclusively with FastAPI via HTTP (no direct ML imports), organized into 4 pages: **Home Dashboard**, **Disease Detection** (Compare All 3 Models with cards, agreement banner & bar chart), **Explainable AI** (2-panel Grad-CAM `Original` + `Overlay` and SHAP), and **About Project**.
 - **Backend:** FastAPI (`backend/`) — loads all three `.keras` models once at startup via `lifespan`, validates uploads strictly, caches Grad-CAM sub-models, and exposes REST endpoints + static asset mounts.
 - **ML Models:** Three preserved Keras 3.13.2 models (`compile=False`) expecting raw RGB `float32 [0, 255]` input (`224 × 224 × 3`), each containing its own baked-in preprocessing layer.
 
@@ -80,43 +80,73 @@ Source: `results/three_model_test_metrics.csv` (verified verbatim; never modifie
 
 ---
 
-## Installation & Setup
+## Installation & Setup (From Scratch)
 
-### 1. Create a Python 3.12 Virtual Environment
+### Prerequisites
+- **Git** and **Python 3.12**
+
+### 1. Clone the Repository
+```cmd
+git clone https://github.com/kavyashreesr2209/MediLeaf-AI.git
+cd MediLeaf-AI
+```
+
+### 2. Create a Python 3.12 Virtual Environment
+**Windows (Command Prompt / PowerShell):**
+```cmd
+py -3.12 -m venv .venv
+```
+**Linux / macOS:**
 ```bash
-python -m venv .venv
-# Windows (PowerShell)
-.venv\Scripts\Activate.ps1
-# Linux / macOS
+python3.12 -m venv .venv
 source .venv/bin/activate
 ```
 
-### 2. Install Dependencies
+### 3. Install Dependencies
+**Windows (Command Prompt / PowerShell — run one line at a time):**
+```cmd
+.venv\Scripts\python.exe -m pip install --upgrade pip
+```
+```cmd
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+**Linux / macOS:**
 ```bash
 pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-### 3. Configure Environment
-```bash
-cp .env.example .env
-```
-
 ---
 
-## Running the Application
+## Running the Application Locally (2 Terminals)
 
 ### Terminal 1 — Start FastAPI Backend
+**Windows:**
+```cmd
+.venv\Scripts\uvicorn.exe backend.main:app --host 127.0.0.1 --port 8000
+```
+**Linux / macOS:**
 ```bash
 uvicorn backend.main:app --host 127.0.0.1 --port 8000
 ```
-Interactive Swagger UI docs: `http://127.0.0.1:8000/docs`
+Wait ~15–30 seconds until `Uvicorn running on http://127.0.0.1:8000` appears.
+- Health check: `http://127.0.0.1:8000/health` (`"status": "healthy"`, `"loaded_model_count": 3`)
+- Swagger UI docs: `http://127.0.0.1:8000/docs`
 
 ### Terminal 2 — Start Streamlit Frontend
+Open a **second** terminal inside `MediLeaf-AI`:
+
+**Windows:**
+```cmd
+.venv\Scripts\streamlit.exe run app.py --server.port 8501
+```
+**Linux / macOS:**
 ```bash
 streamlit run app.py --server.port 8501
 ```
 Open: `http://localhost:8501`
+
+Press `Ctrl + C` in both terminals to stop the servers.
 
 ---
 
