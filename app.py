@@ -152,34 +152,30 @@ html, body, [class*="css"] {
     background: linear-gradient(120deg, #e3f8e9, #ffffff);
     border: 1px solid #b9e5c4;
     border-radius: 16px;
-    padding: 20px;
+    padding: 18px 20px;
+    min-height: 148px;
     margin-bottom: 12px;
 }
 
 .result-card h3 {
     color: #0b6e41;
+    font-size: 16px;
+    font-weight: 700;
     margin-top: 0;
-    margin-bottom: 4px;
+    margin-bottom: 6px;
+    padding-top: 0;
 }
 
 .result-card h2 {
     color: #063b27;
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.25;
     margin-top: 0;
-    margin-bottom: 6px;
+    margin-bottom: 8px;
+    padding-top: 0;
+    overflow-wrap: normal;
 }
-
-.status-pill {
-    display: inline-block;
-    padding: 5px 12px;
-    border-radius: 999px;
-    font-size: 12px;
-    font-weight: 700;
-    margin-bottom: 6px;
-}
-
-.status-ok { background: #16a05d; color: #ffffff !important; }
-.status-warn { background: #d9822b; color: #ffffff !important; }
-.status-err { background: #c0392b; color: #ffffff !important; }
 
 .small-note {
     color: #64756a;
@@ -303,58 +299,11 @@ def show_hero() -> None:
     )
 
 
-def plot_probabilities_bar(probabilities: Dict[str, float], title: str) -> plt.Figure:
-    sorted_items = sorted(probabilities.items(), key=lambda kv: kv[1], reverse=False)
-    labels = [k for k, _ in sorted_items]
-    values = [v * 100.0 for _, v in sorted_items]
-    colors = ["#12834b" if i == len(labels) - 1 else "#8ecaa8" for i in range(len(labels))]
-
-    fig, ax = plt.subplots(figsize=(7.5, 3.8))
-    bars = ax.barh(labels, values, color=colors)
-    ax.set_xlim(0, 108)
-    ax.set_xlabel("Probability (%)")
-    ax.set_title(title, fontsize=11, fontweight="bold", color="#075b36")
-    for bar, val in zip(bars, values):
-        ax.text(val + 1.0, bar.get_y() + bar.get_height() / 2, f"{val:.2f}%", va="center", fontsize=8.5)
-    ax.spines["top"].set_visible(False)
-    ax.spines["right"].set_visible(False)
-    fig.tight_layout()
-    return fig
-
-
-def plot_confusion_matrix(labels: List[str], matrix: List[List[int]], model_name: str) -> plt.Figure:
-    arr = np.asarray(matrix, dtype=int)
-    fig, ax = plt.subplots(figsize=(7.2, 5.8))
-    im = ax.imshow(arr, cmap="Greens")
-    ax.set_xticks(range(len(labels)))
-    ax.set_yticks(range(len(labels)))
-    ax.set_xticklabels(labels, rotation=40, ha="right", fontsize=8.5)
-    ax.set_yticklabels(labels, fontsize=8.5)
-    ax.set_xlabel("Predicted Class")
-    ax.set_ylabel("True Class")
-    ax.set_title(f"{model_name} Confusion Matrix (n = {int(arr.sum())})", fontweight="bold", color="#075b36")
-    thresh = arr.max() / 2.0 if arr.size else 0
-    for i in range(arr.shape[0]):
-        for j in range(arr.shape[1]):
-            val = arr[i, j]
-            ax.text(
-                j,
-                i,
-                str(val),
-                ha="center",
-                va="center",
-                color="white" if val > thresh else "#143022",
-                fontsize=8.5,
-                fontweight="bold" if val > 0 else "normal",
-            )
-    fig.colorbar(im, ax=ax, fraction=0.046, pad=0.04)
-    fig.tight_layout()
-    return fig
-
-
 # --------------------------------------------------
-# 4. SIDEBAR NAVIGATION & LIVE API STATUS
+# 4. SIDEBAR NAVIGATION
 # --------------------------------------------------
+
+api_url = DEFAULT_API_URL
 
 with st.sidebar:
     st.markdown("<h1 style='text-align:center; margin-bottom:0;'>🌿</h1>", unsafe_allow_html=True)
@@ -365,38 +314,12 @@ with st.sidebar:
     )
     st.divider()
 
-    api_url = st.text_input(
-        "FastAPI Backend URL",
-        value=DEFAULT_API_URL,
-        help="Address of the running MediLeaf AI FastAPI backend.",
-    ).rstrip("/")
-
-    health_data, health_err = api_get(api_url, "/health", timeout=4)
-    if health_data and health_data.get("status") == "healthy":
-        st.markdown(
-            f"<span class='status-pill status-ok'>● API Online &bull; {health_data['loaded_model_count']}/{health_data['total_model_count']} Models</span>",
-            unsafe_allow_html=True,
-        )
-    elif health_data:
-        st.markdown(
-            f"<span class='status-pill status-warn'>● API Degraded &bull; {health_data['loaded_model_count']}/{health_data['total_model_count']} Models</span>",
-            unsafe_allow_html=True,
-        )
-    else:
-        st.markdown(
-            "<span class='status-pill status-err'>● API Offline</span>",
-            unsafe_allow_html=True,
-        )
-
-    st.divider()
-
     page = st.radio(
         "NAVIGATION",
         [
             "Home Dashboard",
             "Disease Detection",
             "Explainable AI",
-            "Performance Dashboard",
             "About Project",
         ],
     )
@@ -414,12 +337,6 @@ with st.sidebar:
 
 if page == "Home Dashboard":
     show_hero()
-
-    if health_err:
-        st.warning(
-            f"Backend connection notice: {health_err}\n\n"
-            "Start the backend with: `uvicorn backend.main:app --host 127.0.0.1 --port 8000`"
-        )
 
     st.markdown('<div class="section-title">System Overview</div>', unsafe_allow_html=True)
     st.write(
@@ -476,7 +393,7 @@ if page == "Home Dashboard":
 
 
 # --------------------------------------------------
-# 6. DISEASE DETECTION (Single + 3-Model Comparison)
+# 6. DISEASE DETECTION (Three-Model Comparison)
 # --------------------------------------------------
 
 elif page == "Disease Detection":
@@ -490,8 +407,7 @@ elif page == "Disease Detection":
 
     if uploaded_file is None:
         st.info(
-            "Upload a mango leaf image above to run single-model classification or "
-            "compare all three trained models side by side."
+            "Upload a mango leaf image above to compare all three trained models side by side."
         )
     else:
         file_bytes = uploaded_file.getvalue()
@@ -520,84 +436,29 @@ elif page == "Disease Detection":
                     unsafe_allow_html=True,
                 )
 
-                selected_model = st.selectbox("Select Model (for Individual Prediction)", MODEL_OPTIONS)
-
             # Reset cached image results when a different image is uploaded
             if st.session_state.get("image_hash") != img_hash:
                 st.session_state["image_hash"] = img_hash
                 st.session_state["image_bytes"] = file_bytes
                 st.session_state["image_name"] = uploaded_file.name
                 st.session_state["image_mime"] = content_type
-                for key in ("single_result", "all_result", "gradcam_result", "shap_result"):
+                for key in ("all_result", "gradcam_result", "shap_result"):
                     st.session_state.pop(key, None)
 
-            btn_col1, btn_col2 = st.columns(2)
-
-            with btn_col1:
-                if st.button(f"🔍 Predict with {selected_model}", width="stretch"):
-                    with st.spinner(f"Running {selected_model} via FastAPI..."):
-                        res, err = api_post_image(
-                            api_url,
-                            "/predict",
-                            file_bytes,
-                            uploaded_file.name,
-                            content_type,
-                            data={"model_name": selected_model},
-                        )
-                    if err:
-                        st.error(err)
-                    else:
-                        st.session_state["single_result"] = res
-                        st.success(f"{selected_model} prediction completed.")
-
-            with btn_col2:
-                if st.button("⚖️ Compare All 3 Models", width="stretch"):
-                    with st.spinner("Running Custom CNN, MobileNetV2, and EfficientNetB0..."):
-                        res, err = api_post_image(
-                            api_url,
-                            "/predict-all",
-                            file_bytes,
-                            uploaded_file.name,
-                            content_type,
-                        )
-                    if err:
-                        st.error(err)
-                    else:
-                        st.session_state["all_result"] = res
-                        st.success("Three-model comparison completed.")
-
-            # --- Display Single Prediction ---
-            if "single_result" in st.session_state:
-                sr = st.session_state["single_result"]
-                st.markdown('<div class="section-title">Individual Prediction</div>', unsafe_allow_html=True)
-                sc1, sc2 = st.columns([1, 1.3])
-                with sc1:
-                    st.markdown(
-                        f"""
-                        <div class="result-card">
-                            <h3>{sr['model_name']}</h3>
-                            <h2>{sr['predicted_disease']}</h2>
-                            <p><b>Confidence:</b> {sr['confidence_percent']:.2f}%</p>
-                            <p><b>Class Index:</b> {sr['class_index']}</p>
-                        </div>
-                        """,
-                        unsafe_allow_html=True,
+            if st.button("⚖️ Compare All 3 Models", width="stretch"):
+                with st.spinner("Running Custom CNN, MobileNetV2, and EfficientNetB0..."):
+                    res, err = api_post_image(
+                        api_url,
+                        "/predict-all",
+                        file_bytes,
+                        uploaded_file.name,
+                        content_type,
                     )
-                    prob_df = pd.DataFrame(
-                        [
-                            {"Class": k, "Probability (%)": round(v * 100.0, 2)}
-                            for k, v in sorted(sr["probabilities"].items(), key=lambda kv: kv[1], reverse=True)
-                        ]
-                    )
-                    st.dataframe(prob_df, width="stretch", hide_index=True)
-
-                with sc2:
-                    fig = plot_probabilities_bar(
-                        sr["probabilities"],
-                        f"Class Probabilities — {sr['model_name']}",
-                    )
-                    st.pyplot(fig, width="stretch")
-                    plt.close(fig)
+                if err:
+                    st.error(err)
+                else:
+                    st.session_state["all_result"] = res
+                    st.success("Three-model comparison completed.")
 
             # --- Display Three-Model Comparison ---
             if "all_result" in st.session_state:
@@ -634,48 +495,33 @@ elif page == "Disease Detection":
                         "No majority prediction is forced — review each model and XAI visualization carefully."
                     )
 
-                comp_df = pd.DataFrame(
-                    [
-                        {
-                            "Model": p["model_name"],
-                            "Predicted Disease": p["predicted_disease"],
-                            "Confidence (%)": p["confidence_percent"],
-                        }
-                        for p in ar["predictions"]
-                    ]
-                )
-                tbl_col, chart_col = st.columns([1, 1.2])
-                with tbl_col:
-                    st.dataframe(comp_df, width="stretch", hide_index=True)
-                with chart_col:
-                    fig, ax = plt.subplots(figsize=(6.2, 3.0))
-                    bars = ax.bar(
-                        comp_df["Model"],
-                        comp_df["Confidence (%)"],
-                        color=["#0f766e", "#12834b", "#065f46"],
-                    )
-                    ax.set_ylim(0, 112)
-                    ax.set_ylabel("Confidence (%)")
-                    ax.set_title("Model Confidence Comparison", fontweight="bold", color="#075b36")
-                    for bar, val in zip(bars, comp_df["Confidence (%)"]):
-                        ax.text(
-                            bar.get_x() + bar.get_width() / 2,
-                            val + 1.5,
-                            f"{val:.2f}%",
-                            ha="center",
-                            fontsize=9,
-                            fontweight="bold",
-                        )
-                    ax.spines["top"].set_visible(False)
-                    ax.spines["right"].set_visible(False)
-                    fig.tight_layout()
-                    st.pyplot(fig, width="stretch")
-                    plt.close(fig)
+                model_labels = [p["model_name"] for p in ar["predictions"]]
+                conf_values = [p["confidence_percent"] for p in ar["predictions"]]
 
-                st.info(
-                    "Confidence represents the model's softmax probability for its predicted class. "
-                    "High confidence does not guarantee correctness on out-of-distribution images."
+                fig, ax = plt.subplots(figsize=(7.5, 3.0))
+                bars = ax.bar(
+                    model_labels,
+                    conf_values,
+                    color=["#0f766e", "#12834b", "#065f46"],
+                    width=0.5,
                 )
+                ax.set_ylim(0, 112)
+                ax.set_ylabel("Confidence (%)")
+                ax.set_title("Model Confidence Comparison", fontweight="bold", color="#075b36")
+                for bar, val in zip(bars, conf_values):
+                    ax.text(
+                        bar.get_x() + bar.get_width() / 2,
+                        val + 1.5,
+                        f"{val:.2f}%",
+                        ha="center",
+                        fontsize=9,
+                        fontweight="bold",
+                    )
+                ax.spines["top"].set_visible(False)
+                ax.spines["right"].set_visible(False)
+                fig.tight_layout()
+                st.pyplot(fig, width="stretch")
+                plt.close(fig)
 
 
 # --------------------------------------------------
@@ -686,8 +532,8 @@ elif page == "Explainable AI":
     show_hero()
     st.markdown('<div class="section-title">✨ Explainable AI Insights</div>', unsafe_allow_html=True)
 
-    tab_gcam, tab_shap, tab_gallery = st.tabs(
-        ["🔥 Grad-CAM Visualization", "🔍 SHAP Explanation", "🖼️ Saved XAI Assets"]
+    tab_gcam, tab_shap = st.tabs(
+        ["🔥 Grad-CAM Visualization", "🔍 SHAP Explanation"]
     )
 
     has_image = "image_bytes" in st.session_state
@@ -725,13 +571,11 @@ elif page == "Explainable AI":
                     f"**Model:** {gr['model_name']} &nbsp;|&nbsp; **Predicted:** {gr['predicted_disease']} "
                     f"({gr['confidence_percent']:.2f}%) &nbsp;|&nbsp; **Conv Layer:** `{gr['target_layer']}`"
                 )
-                c1, c2, c3 = st.columns(3)
+                c1, c2 = st.columns(2)
                 with c1:
                     st.image(decode_b64_image(gr["original_image_base64"]), caption="Original (224×224)", width="stretch")
                 with c2:
-                    st.image(decode_b64_image(gr["heatmap_image_base64"]), caption="Grad-CAM Heatmap", width="stretch")
-                with c3:
-                    st.image(decode_b64_image(gr["overlay_image_base64"]), caption="Overlay Visualization", width="stretch")
+                    st.image(decode_b64_image(gr["overlay_image_base64"]), caption="Grad-CAM Overlay", width="stretch")
                 st.info(gr["description"])
 
     with tab_shap:
@@ -785,148 +629,8 @@ elif page == "Explainable AI":
                 mc4.metric("Negative Pixels", f"{stats['negative_pixel_fraction'] * 100:.1f}%")
                 st.info(shr["description"])
 
-    with tab_gallery:
-        st.markdown("### Pre-Generated Retrained XAI Assets")
-        metrics_data, metrics_err = api_get(api_url, "/metrics", timeout=10)
-        if metrics_err:
-            st.error(metrics_err)
-        else:
-            assets = metrics_data.get("available_xai_assets", {})
-            gcam_files = assets.get("gradcam", [])
-            shap_files = assets.get("shap", [])
-            if gcam_files:
-                st.markdown("#### Saved Grad-CAM Comparisons")
-                for fname in gcam_files:
-                    st.image(f"{api_url}/assets/gradcam/{fname}", caption=fname, width="stretch")
-            if shap_files:
-                st.markdown("#### Saved SHAP Visualizations")
-                cols = st.columns(2)
-                for idx, fname in enumerate(shap_files):
-                    with cols[idx % 2]:
-                        st.image(f"{api_url}/assets/shap/{fname}", caption=fname, width="stretch")
-            if not gcam_files and not shap_files:
-                st.info("No saved XAI asset images found.")
-
-
 # --------------------------------------------------
-# 8. PERFORMANCE DASHBOARD
-# --------------------------------------------------
-
-elif page == "Performance Dashboard":
-    show_hero()
-    st.markdown('<div class="section-title">📊 Model Performance Dashboard</div>', unsafe_allow_html=True)
-
-    data, err = api_get(api_url, "/metrics", timeout=10)
-    if err:
-        st.error(err)
-    else:
-        summary = data.get("summary_metrics", [])
-        if summary:
-            st.markdown(
-                f"Authoritative evaluation metrics on the **{data['test_dataset_size']}-image** "
-                f"leakage-free test split ({data['total_leakage_free_images']:,} total unique images)."
-            )
-            df_sum = pd.DataFrame(summary)
-            st.dataframe(
-                df_sum.style.format(
-                    {
-                        "Accuracy": "{:.6f}",
-                        "Macro Precision": "{:.6f}",
-                        "Macro Recall": "{:.6f}",
-                        "Macro F1": "{:.6f}",
-                        "Weighted F1": "{:.6f}",
-                    }
-                ),
-                width="stretch",
-                hide_index=True,
-            )
-
-            # Grouped comparison chart
-            metric_cols = ["Accuracy", "Macro Precision", "Macro Recall", "Macro F1", "Weighted F1"]
-            fig, ax = plt.subplots(figsize=(9.5, 4.2))
-            x = np.arange(len(metric_cols))
-            width = 0.25
-            palette = ["#0e7490", "#16a05d", "#064e3b"]
-            for idx, row in enumerate(summary):
-                vals = [row[m] * 100.0 for m in metric_cols]
-                ax.bar(x + (idx - 1) * width, vals, width, label=row["Model"], color=palette[idx % len(palette)])
-            ax.set_xticks(x)
-            ax.set_xticklabels(metric_cols, fontsize=9)
-            ax.set_ylim(99.0, 100.0)
-            ax.set_ylabel("Score (%)")
-            ax.set_title("Test Evaluation Metric Comparison (Zoomed 99%–100%)", fontweight="bold", color="#075b36")
-            ax.legend(loc="lower right")
-            ax.grid(axis="y", linestyle="--", alpha=0.35)
-            ax.spines["top"].set_visible(False)
-            ax.spines["right"].set_visible(False)
-            fig.tight_layout()
-            st.pyplot(fig, width="stretch")
-            plt.close(fig)
-
-        # Confusion matrices rendered directly from authoritative CSVs
-        cms = data.get("confusion_matrices", {})
-        if cms:
-            st.markdown('<div class="section-title">Confusion Matrices (597 Test Images)</div>', unsafe_allow_html=True)
-            cm_model = st.selectbox("Select Model Confusion Matrix", list(cms.keys()))
-            cm_info = cms[cm_model]
-            c_left, c_right = st.columns([1.2, 1])
-            with c_left:
-                fig_cm = plot_confusion_matrix(cm_info["labels"], cm_info["matrix"], cm_model)
-                st.pyplot(fig_cm, width="stretch")
-                plt.close(fig_cm)
-            with c_right:
-                reports = data.get("classification_reports", {})
-                if cm_model in reports:
-                    st.markdown(f"#### Classification Report — {cm_model}")
-                    st.dataframe(pd.DataFrame(reports[cm_model]), width="stretch", hide_index=True)
-
-        # Existing saved evaluation PNG graphs
-        plots = data.get("available_plots", [])
-        if plots:
-            st.markdown('<div class="section-title">Saved Evaluation Graphs</div>', unsafe_allow_html=True)
-            cols = st.columns(2)
-            for idx, fname in enumerate(plots):
-                with cols[idx % 2]:
-                    st.image(f"{api_url}/assets/plots/{fname}", caption=fname, width="stretch")
-
-        # Available training histories
-        histories = data.get("training_histories", {})
-        if histories:
-            st.markdown('<div class="section-title">Training Curves (Available Logs)</div>', unsafe_allow_html=True)
-            hist_name = st.selectbox("Select Training Log", list(histories.keys()))
-            df_hist = pd.DataFrame(histories[hist_name])
-            tc1, tc2 = st.columns(2)
-            with tc1:
-                fig, ax = plt.subplots(figsize=(6, 3.6))
-                ax.plot(df_hist["epoch"], df_hist["accuracy"], label="Train Acc", color="#12834b")
-                ax.plot(df_hist["epoch"], df_hist["val_accuracy"], label="Val Acc", color="#0e7490")
-                ax.set_xlabel("Epoch")
-                ax.set_ylabel("Accuracy")
-                ax.set_title(f"{hist_name} — Accuracy", fontweight="bold", color="#075b36")
-                ax.legend()
-                ax.grid(alpha=0.3)
-                fig.tight_layout()
-                st.pyplot(fig, width="stretch")
-                plt.close(fig)
-            with tc2:
-                fig, ax = plt.subplots(figsize=(6, 3.6))
-                ax.plot(df_hist["epoch"], df_hist["loss"], label="Train Loss", color="#d97706")
-                ax.plot(df_hist["epoch"], df_hist["val_loss"], label="Val Loss", color="#b91c1c")
-                ax.set_xlabel("Epoch")
-                ax.set_ylabel("Loss")
-                ax.set_title(f"{hist_name} — Loss", fontweight="bold", color="#075b36")
-                ax.legend()
-                ax.grid(alpha=0.3)
-                fig.tight_layout()
-                st.pyplot(fig, width="stretch")
-                plt.close(fig)
-
-        for note in data.get("notes", []):
-            st.caption(f"ℹ️ {note}")
-
-
-# --------------------------------------------------
-# 9. ABOUT PROJECT
+# 8. ABOUT PROJECT
 # --------------------------------------------------
 
 elif page == "About Project":
